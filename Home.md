@@ -1,12 +1,16 @@
 # Welcome to the Filmwandler wiki!
 
-Mit diesem Skript kann man einen beliebigen Film in eines von 6 sehr verbreiteten Formaten umwandeln:
-* AVCHD:  .mp4  + H.264/AVC  + AAC
-* DivX10: .mkv  + H.265/HEVC + AAC
-* OGG:    .ogv  + Theora     + Vorbis
-* WebM:  . webm + VP9        + Opus
-* AVI:    .avi  + DivX5      + MP3
-* 3GPP:   .3gp  + H.263      + AAC  (128x96 176x144 352x288 704x576 1408x1152)
+Mit diesem Skript kann man einen beliebigen Film in eines von 10 sehr verbreiteten Formaten umwandeln:
+  - DivX10: mkv  + H.265/HEVC + AAC
+  - WebM:   webm + VP9        + Opus
+  - MP4:    mp4  + H.264/AVC  + AAC
+  - AVCHD:  mts  + H.264/AVC  + AC3
+  - AVI:    avi  + DivX5      + MP3
+  - FLV:    flv  + FLV        + MP3  (Sorenson Spark: H.263)
+  - 3GPP:   3gp  + H.263      + AAC  (128x96 176x144 352x288 704x576 1408x1152)
+  - OGG:    ogv  + Theora     + Vorbis
+  - MPEG:   mpeg + MPEG-2     + AC3
+  - MPG:    mpg  + MPEG-1     + MP2
 
 ---
 
