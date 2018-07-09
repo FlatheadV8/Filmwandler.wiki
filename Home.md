@@ -3,8 +3,8 @@
 Mit diesem Skript kann man einen beliebigen Film in eines von 10 sehr verbreiteten Formaten umwandeln:
   - DivX10: mkv  + H.265/HEVC + AAC
   - WebM:   webm + VP9        + Opus
-  - MP4:    mp4  + H.264/AVC  + AAC
-  - AVCHD:  mts  + H.264/AVC  + AC3
+  - MP4:    mp4  + H.264/AVC  + AAC => Fokus liegt auf hohe Kodiergeschwindigkeit
+  - AVCHD:  mts  + H.264/AVC  + AC3 => Fokus liegt auf Kompatibilität zur Blu-ray
   - AVI:    avi  + DivX5      + MP3
   - FLV:    flv  + FLV        + MP3  (Sorenson Spark: H.263)
   - 3GPP:   3gp  + H.263      + AAC  (128x96 176x144 352x288 704x576 1408x1152)
