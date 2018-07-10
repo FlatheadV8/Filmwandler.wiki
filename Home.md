@@ -58,17 +58,18 @@ Welches Format am Ende rauskommen soll, wird über die Dateiendung des Dateiname
 
 Ein Test mit einem Ausschnitt von 20 Sekunden aus dem Film "Iron Man 3" (ca. 14 GB groß) im Format 1920x800, ergab folgende Werte:
 
-    mit der Option "-vq" 0 dauert das enkodieren 57 Sekunden und ergibt eine 3072 kB große Datei
-    mit der Option "-vq" 1 dauert das enkodieren 72 Sekunden und ergibt eine 4096 kB große Datei
-    mit der Option "-vq" 2 dauert das enkodieren 73 Sekunden und ergibt eine 5120 kB große Datei
-    mit der Option "-vq" 3 dauert das enkodieren 74 Sekunden und ergibt eine 5120 kB große Datei
-    mit der Option "-vq" 4 dauert das enkodieren 77 Sekunden und ergibt eine 7168 kB große Datei
-    mit der Option "-vq" 5 dauert das enkodieren 98 Sekunden und ergibt eine 8192 kB große Datei
-    mit der Option "-vq" 6 dauert das enkodieren 277 Sekunden und ergibt eine 12288 kB große Datei
-    mit der Option "-vq" 7 dauert das enkodieren 439 Sekunden und ergibt eine 19456 kB große Datei
-    mit der Option "-vq" 8 dauert das enkodieren 670 Sekunden und ergibt eine 28672 kB große Datei
-    mit der Option "-vq" 9 dauert das enkodieren 997 Sekunden und ergibt eine 45056 kB große Datei
+    mit der Option "-vq" 0 dauert das enkodieren 55 Sekunden und ergibt eine 3072 kB große Datei
+    mit der Option "-vq" 1 dauert das enkodieren 71 Sekunden und ergibt eine 4096 kB große Datei
+    mit der Option "-vq" 2 dauert das enkodieren 71 Sekunden und ergibt eine 5120 kB große Datei
+    mit der Option "-vq" 3 dauert das enkodieren 71 Sekunden und ergibt eine 5120 kB große Datei
+    mit der Option "-vq" 4 dauert das enkodieren 74 Sekunden und ergibt eine 7168 kB große Datei
+    mit der Option "-vq" 5 dauert das enkodieren 96 Sekunden und ergibt eine 8192 kB große Datei
+    mit der Option "-vq" 6 dauert das enkodieren 118 Sekunden und ergibt eine 12288 kB große Datei
+    mit der Option "-vq" 7 dauert das enkodieren 174 Sekunden und ergibt eine 19456 kB große Datei
+    mit der Option "-vq" 8 dauert das enkodieren 247 Sekunden und ergibt eine 28672 kB große Datei
+    mit der Option "-vq" 9 dauert das enkodieren 361 Sekunden und ergibt eine 45056 kB große Datei
 
+    "-vq" steht für "Video-Qualität"
 ---
 
 Hier ein paar Beispiel, wie das Skript verwendet werden kann:
