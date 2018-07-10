@@ -58,7 +58,7 @@ Welches Format am Ende rauskommen soll, wird über die Dateiendung des Dateiname
 
 Ein Test mit einem Ausschnitt von 20 Sekunden aus dem Film "Iron Man 3" (ca. 14 GB groß) im Format 1920x800, ergab folgende Werte ("-vq" steht für "Video-Qualität"):
 
-MTS:
+    MTS:
     mit der Option "-vq" 0 dauert das enkodieren 55 Sekunden und ergibt eine 3072 kB große Datei
     mit der Option "-vq" 1 dauert das enkodieren 71 Sekunden und ergibt eine 4096 kB große Datei
     mit der Option "-vq" 2 dauert das enkodieren 71 Sekunden und ergibt eine 5120 kB große Datei
@@ -70,7 +70,7 @@ MTS:
     mit der Option "-vq" 8 dauert das enkodieren 247 Sekunden und ergibt eine 28672 kB große Datei
     mit der Option "-vq" 9 dauert das enkodieren 361 Sekunden und ergibt eine 45056 kB große Datei
 
-MP4:
+    MP4:
     mit der Option "-vq" 0 dauert das enkodieren 50 Sekunden und ergibt eine 3072 kB große Datei
     mit der Option "-vq" 1 dauert das enkodieren 52 Sekunden und ergibt eine 4096 kB große Datei
     mit der Option "-vq" 2 dauert das enkodieren 51 Sekunden und ergibt eine 4096 kB große Datei
