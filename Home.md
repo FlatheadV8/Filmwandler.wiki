@@ -56,6 +56,19 @@ Unter anderem besitzt dieses Skript Optionen, mit denen folgendes erreicht werde
 
 Welches Format am Ende rauskommen soll, wird über die Dateiendung des Dateinamens vom neuen Film festgelegt.
 
+Ein Test mit einem Ausschnitt von 20 Sekunden aus dem Film "Iron Man 3" (ca. 14 GB groß) im Format 1920x800, ergab folgende Werte:
+
+    mit der Option "-vq" 0 dauert das enkodieren 57 Sekunden und ergibt eine 3,0M große Datei
+    mit der Option "-vq" 1 dauert das enkodieren 72 Sekunden und ergibt eine 4,0M große Datei
+    mit der Option "-vq" 2 dauert das enkodieren 73 Sekunden und ergibt eine 5,0M große Datei
+    mit der Option "-vq" 3 dauert das enkodieren 74 Sekunden und ergibt eine 5,0M große Datei
+    mit der Option "-vq" 4 dauert das enkodieren 77 Sekunden und ergibt eine 7,0M große Datei
+    mit der Option "-vq" 5 dauert das enkodieren 98 Sekunden und ergibt eine 8,0M große Datei
+    mit der Option "-vq" 6 dauert das enkodieren 277 Sekunden und ergibt eine 12M große Datei
+    mit der Option "-vq" 7 dauert das enkodieren 439 Sekunden und ergibt eine 19M große Datei
+    mit der Option "-vq" 8 dauert das enkodieren 670 Sekunden und ergibt eine 28M große Datei
+    mit der Option "-vq" 9 dauert das enkodieren 997 Sekunden und ergibt eine 44M große Datei
+
 ---
 
 Hier ein paar Beispiel, wie das Skript verwendet werden kann:
