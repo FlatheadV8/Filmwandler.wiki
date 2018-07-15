@@ -12,6 +12,16 @@ Mit diesem Skript kann man einen beliebigen Film in eines von 10 sehr verbreitet
   - MPEG:   mpeg + MPEG-2     + AC3
   - MPG:    mpg  + MPEG-1     + MP2
 
+Die einzelnen Formate werden für unterschiedliche Anwendungsfälle empfohlen:
+  - mkv: das braucht man eigentlich nicht, wenn möglich, dann lieber WebW verwenden;
+  - webm: hohe Kompatibilität und sehr kleine Dateien, benötigt aber zum kodieren sehr viel Zeit oder einen schnellen Rechner, ist sehr gut zum archivieren geeignet
+  - mp4: hohe Kompatibilität, benötigt zum kodieren relativ viel Zeit oder einen relativ schnellen Rechner
+  - mts: gleiche Codec-Kombination wie bei BluRay, benötigt zum kodieren relativ viel Zeit oder einen relativ schnellen Rechner
+  - avi: hohe Kompatibilität aber recht große Dateien, benötigt aber zum kodieren sehr wenig Zeit oder keinen besonders schnellen Rechner
+  - flv: das braucht man eigentlich nicht mehr, nur verwenden, wenn das Ziel es verlangt;
+  - ogg: nicht so kompatibel wie AVI, MP4 aber genauso frei wie WebM, benötigt aber wesentlich weniger Zeit/Rechenleistung beim Kodieren als WebM
+  - mpeg: das braucht man eigentlich nicht mehr, nur verwenden, wenn das Ziel es verlangt;
+  - mpg: das braucht man eigentlich nicht mehr, nur verwenden, wenn das Ziel es verlangt;
 ---
 
 Dieses Skript ist optimiert für FreeBSD, funktioniert aber auch auf Linux.
