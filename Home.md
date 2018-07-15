@@ -19,7 +19,8 @@ Die einzelnen Formate werden für unterschiedliche Anwendungsfälle empfohlen:
   - mts: gleiche Codec-Kombination wie bei BluRay, benötigt zum kodieren relativ viel Zeit oder einen relativ schnellen Rechner
   - avi: hohe Kompatibilität aber recht große Dateien, benötigt aber zum kodieren sehr wenig Zeit oder keinen besonders schnellen Rechner
   - flv: das braucht man eigentlich nicht mehr, nur verwenden, wenn das Ziel es verlangt;
-  - ogg: nicht so kompatibel wie AVI, MP4 aber genauso frei wie WebM, benötigt aber wesentlich weniger Zeit/Rechenleistung beim Kodieren als WebM
+  - 3gp: das braucht man eigentlich nicht mehr, nur verwenden, wenn das Ziel es verlangt;
+  - ogv: nicht so kompatibel wie AVI, MP4 aber genauso frei wie WebM, benötigt aber wesentlich weniger Zeit/Rechenleistung beim Kodieren als WebM
   - mpeg: das braucht man eigentlich nicht mehr, nur verwenden, wenn das Ziel es verlangt;
   - mpg: das braucht man eigentlich nicht mehr, nur verwenden, wenn das Ziel es verlangt;
 ---
