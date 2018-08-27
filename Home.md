@@ -179,6 +179,10 @@ Will man den Film am Ende in einem kleineren Format, dann kann man das wie folgt
         # dann wird so die 3. Tonspur angegeben (die Zaehlweise beginnt mit 0)
         -ton 2
 
+        # Stereo-Ausgabe erzwingen
+	# egal wieviele Audio-Kanäle der Originalfilm hat, der neue Film wird Stereo haben
+	-stereo
+
         # wenn die Bildaufloesung des Originalfilmes nicht automatisch ermittelt
         # werden kann, dann muss sie manuell als Parameter uebergeben werden
         -ist_xmaly 480x270
