@@ -350,17 +350,9 @@ Will man den Film am Ende in einem kleineren Format, dann kann man das wie folgt
 ---
 ToDo:
 
+Das mehr als eine Tonspur ausgewählt werden kann.
+
 Leider kann mkvmerge nicht alle Untertitel bearbeiten. Wenn mkvmerge mit der Option "--identify" die Untertitel anzeigt, dann kann es sie auch mit der Option "-s" bearbeiten, sonst nicht.
+Dazu ist es aber zwingend notwendig, dass die Untertitelspuren am Anfang der Filmdatei beginnen, was leider nicht immer der Fall ist. Oft starten die Untertitelspuren erst nach dem Vorspann, von solchen Filmen wird dieses Skript auf absehbare Zeit keine Untertitelspuren bearbeiten können.
 
-Dieser Film hat 14 Untertitel, leider wird keiner davon angezeigt:
-    > mkvmerge --identify Film.mpg
-    Datei »Film.mpg«: Container: MPEG-Programmdatenstrom
-    Spur ID 0: video (MPEG-1/2)
-    Spur ID 1: audio (AC-3)
-    Spur ID 2: audio (AC-3)
-    Spur ID 3: audio (AC-3)
-    Spur ID 4: audio (AC-3)
-    Spur ID 5: audio (AC-3)
-    Spur ID 6: audio (AC-3)
-
-Im Skript muss noch eingebaut werden, dass die Untertitel zwar nicht ausgewählt werden können, wenn man die Werbung aus dem Film entfernen möchte aber es soll noch eingebaut werden, dass die Untertitel ausgewählt werden können, wenn man nur ein einziges Stück aus dem Film haben möchte bzw. dass die Einzelteile zwischen den Werbepausen entsprechend liegen bleiben. So dass der Nutzer diese anderweitig weiterverarbeiten kann.
+Im Skript muss noch eingebaut werden, dass die gewünschten Untertitel ausgewählt werden können und das mehr als ein Untertitel ausgewählt werden kann.
