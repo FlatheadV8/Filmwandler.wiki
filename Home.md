@@ -356,3 +356,5 @@ Leider kann mkvmerge nicht alle Untertitel bearbeiten. Wenn mkvmerge mit der Opt
 Dazu ist es aber zwingend notwendig, dass die Untertitelspuren am Anfang der Filmdatei beginnen, was leider nicht immer der Fall ist. Oft starten die Untertitelspuren erst nach dem Vorspann, von solchen Filmen wird dieses Skript auf absehbare Zeit keine Untertitelspuren bearbeiten können.
 
 Im Skript muss noch eingebaut werden, dass die gewünschten Untertitel ausgewählt werden können und das mehr als ein Untertitel ausgewählt werden kann.
+
+Wie das "zu Fuß" funktioniert, kann man hier nachlesen: http://wir1234.de/wiki/doku.php?id=untertitel_in_filmen
