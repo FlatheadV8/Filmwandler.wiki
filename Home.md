@@ -357,5 +357,17 @@ will man aus einem Film einen Ausschnitt als MP4- und als MKV-Version (wenn es U
   > Film2MP4+MKV_WebM.sh -q Film.mpg -z Film -schnitt "3538.9-3553.2"
 
 will man in dem Ausschnitt auch die Tonspuren vertauschen (wie im Beispiel oben), dann würde das beispielsweise so aussehen:
-  > Film2MP4+MKV_WebM.sh -q Film.mpg -z Film -schnitt "3538.9-3553.2" -ton 3,0,1,2,4
+  > Film2MP4+MKV_WebM.sh -q Film.mpg -z Filmausschnitt -schnitt "3538.9-3553.2" -ton 3,0,1,2,4
+  > ls -1
+  Film.mpg
+  Filmausschnitt.mp4
+  Filmausschnitt.mkv
 
+oder (wenn der Film keine Untertitel enthält)
+
+  > ls -1
+  Film.mpg
+  Filmausschnitt.mp4
+  Filmausschnitt.webm
+
+Der Vorteil von WebM ist, dass es kompatibler ist, der Vorteil vom MKV ist, dass es alle Untertitelformate verarbeiten kann.
