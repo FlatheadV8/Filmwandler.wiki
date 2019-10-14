@@ -2,7 +2,7 @@
 
 Mit diesem Skript kann man einen beliebigen Film in eines von 10 sehr verbreiteten Formaten umwandeln:
   - DivX10: mkv  + H.265/HEVC + AAC
-  - WebM:   webm + VP9        + Opus
+  - WebM:   webm + VP9        + Opus (leider nur in Stereo)
   - MP4:    mp4  + H.264/AVC  + AAC => Fokus liegt auf hohe Kodiergeschwindigkeit
   - AVCHD:  mts  + H.264/AVC  + AC3 => Fokus liegt auf Kompatibilität zur Blu-ray
   - AVI:    avi  + DivX5      + MP3
@@ -347,14 +347,15 @@ Will man den Film am Ende in einem kleineren Format, dann kann man das wie folgt
         -soll_xmaly WHUXGA              # 7680x4800
         -soll_xmaly QUHD                # 15360x8640
 
----
-ToDo:
 
-Das mehr als eine Tonspur ausgewählt werden kann.
+### einen Film in MP4 + MKV/WebM umwandeln
 
-Leider kann mkvmerge nicht alle Untertitel bearbeiten. Wenn mkvmerge mit der Option "--identify" die Untertitel anzeigt, dann kann es sie auch mit der Option "-s" bearbeiten, sonst nicht.
-Dazu ist es aber zwingend notwendig, dass die Untertitelspuren am Anfang der Filmdatei beginnen, was leider nicht immer der Fall ist. Oft starten die Untertitelspuren erst nach dem Vorspann, von solchen Filmen wird dieses Skript auf absehbare Zeit keine Untertitelspuren bearbeiten können.
+will man einem Film eine MP4- und eine MKV-Version (wenn es Untertitel gibt, dann MKV, wenn es keine gibt, dann WebM) haben, bei der die 4. Tonspur (Deutsch) an die erste Stelle verschoben wird, dann würde das beispielsweise so aussehen:
+  > Film2MP4+MKV_WebM.sh -q Film.mpg -z Film -ton 3,0,1,2,4
 
-Im Skript muss noch eingebaut werden, dass die gewünschten Untertitel ausgewählt werden können und das mehr als ein Untertitel ausgewählt werden kann.
+will man aus einem Film einen Ausschnitt als MP4- und als MKV-Version (wenn es Untertitel gibt, dann MKV, wenn es keine gibt, dann WebM) haben, dann würde das beispielsweise so aussehen:
+  > Film2MP4+MKV_WebM.sh -q Film.mpg -z Film -schnitt "3538.9-3553.2"
 
-Wie das "zu Fuß" funktioniert, kann man hier nachlesen: http://wir1234.de/wiki/doku.php?id=untertitel_in_filmen
+will man in dem Ausschnitt auch die Tonspuren vertauschen (wie im Beispiel oben), dann würde das beispielsweise so aussehen:
+  > Film2MP4+MKV_WebM.sh -q Film.mpg -z Film -schnitt "3538.9-3553.2" -ton 3,0,1,2,4
+
