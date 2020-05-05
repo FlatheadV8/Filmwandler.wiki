@@ -42,6 +42,10 @@ Leider sind einige von den nativen (internen) Codecs noch im Stadium "experiment
 
 Außer bei AVI- und 3GPP-Filmen werden automatisch die Bildauflösungen so umgerechnen, dass der neu erstellte Film quadratische Bildpunkte (Pixel) besitz, auch werden bei diesen Filmen automatisch schwarze Balken angefühgt um am Ende ein 4:3- oder 16:9-Format zu bekommen, wenn es nötig ist.
 
+Will man nicht, dass das Originalformat auf eines der Standardformate geändert wird, dann kann man den Parameter "-orig_dar" setzen. Es ist nicht wichtig was man ihm übergibt, sobald er benutzt wird (auch mit dem Wert "nein"), dann wird er aktiv.
+
+    ~/bin/Filmwandler.sh -q Originalfilm.avi -z HTML5_kompatibler_Film.mp4 -orig_dar ja
+
 ---
 
 Das Skript besitzt viele weitere nützliche Optionen, siehe:
