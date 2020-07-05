@@ -1,7 +1,7 @@
 # Welcome to the Filmwandler wiki!
 
 Mit diesem Skript kann man einen beliebigen Film in eines von 10 sehr verbreiteten Formaten umwandeln:
-  - DivX10: mkv  + H.265/HEVC + AAC
+  - MKV: mkv  + H.265/HEVC + AAC (DivX 10)
   - WebM:   webm + VP9        + Opus (leider nur in Stereo)
   - MP4:    mp4  + H.264/AVC  + AAC => Fokus liegt auf hohe Kodiergeschwindigkeit
   - AVCHD:  mts  + H.264/AVC  + AC3 => Fokus liegt auf Kompatibilität zur Blu-ray
@@ -13,28 +13,28 @@ Mit diesem Skript kann man einen beliebigen Film in eines von 10 sehr verbreitet
   - MPG:    mpg  + MPEG-1     + MP2
 
 Die einzelnen Formate werden für unterschiedliche Anwendungsfälle empfohlen:
-  - mkv: das braucht man eigentlich nicht, wenn möglich, dann lieber WebW verwenden;
-  - webm: hohe Kompatibilität und sehr kleine Dateien, benötigt aber zum kodieren sehr viel Zeit oder einen schnellen Rechner, ist sehr gut zum archivieren geeignet
-  - mp4: hohe Kompatibilität, benötigt zum kodieren relativ viel Zeit oder einen relativ schnellen Rechner
+  - mkv: das braucht man eigentlich nicht, wenn möglich (ohne Untertitel), dann lieber WebM verwenden;
+  - webm: hohe Kompatibilität und sehr kleine Dateien, benötigt aber zum kodieren sehr viel Zeit oder einen schnellen Rechner, ist sehr gut zum archivieren geeignet (es kann leider nur ein weniger verbreites Untertitelformat, das Untertitelformat von DVDs wird nicht unterstützt)
+  - mp4: sehr hohe Kompatibilität, benötigt zum kodieren relativ viel Zeit oder einen relativ schnellen Rechner
   - mts: gleiche Codec-Kombination wie bei BluRay, benötigt zum kodieren relativ viel Zeit oder einen relativ schnellen Rechner
   - avi: hohe Kompatibilität aber recht große Dateien, benötigt aber zum kodieren sehr wenig Zeit oder keinen besonders schnellen Rechner
   - flv: das braucht man eigentlich nicht mehr, nur verwenden, wenn das Ziel es verlangt;
   - 3gp: das braucht man eigentlich nicht mehr, nur verwenden, wenn das Ziel es verlangt;
-  - ogv: nicht so kompatibel wie AVI, MP4 aber genauso frei wie WebM, benötigt aber wesentlich weniger Zeit/Rechenleistung beim Kodieren als WebM
-  - mpeg: das braucht man eigentlich nicht mehr, nur verwenden, wenn das Ziel es verlangt;
-  - mpg: das braucht man eigentlich nicht mehr, nur verwenden, wenn das Ziel es verlangt;
+  - ogv: nicht so kompatibel wie AVI oder MP4 aber genauso frei wie WebM, benötigt aber wesentlich weniger Zeit/Rechenleistung beim Kodieren als WebM
+  - mpeg: gleiche Codec-Kombination wie bei DVD, das braucht man eigentlich nicht mehr, nur verwenden, wenn das Ziel es verlangt;
+  - mpg: gleiche Codec-Kombination wie bei VCD, das braucht man eigentlich nicht mehr, nur verwenden, wenn das Ziel es verlangt;
 ---
 
 Dieses Skript ist optimiert für FreeBSD, funktioniert aber auch auf Linux.
 
-Da es Probleme zwischen der GPL und den Lizenzen vieler Codec-Bibliotheken gibt, ist es häufig problematisch diese Codec-Bibliotheken auf vielen Linux-Distributionen zu betreiben.
+Da es Probleme zwischen der GPL und den Lizenzen vieler Codec-Bibliotheken gibt, ist es häufig problematisch diese Codec-Bibliotheken auf vielen Linux-Distributionen zu betreiben (z.B. den AAC-Encoder vom Frauenhofer Institut -> FDK_AAC, das ist der z.Z. Beste AAC-Encoder).
 
 Aus diesem Grund werden nur auf FreeBSD die externen Codec-Bibliotheken verwendet.
-Man kann das aber nach eigenen Vorstellungen ändern bzw. erweitern, es wird für jedes einzelne Format, separat in der jeweiligen Formatdatei (wie z.B. 'Filmwandler_Format_mp4.txt') definiert.
+Man kann das aber nach eigenen Vorstellungen ändern bzw. erweitern, es wird für jedes einzelne Format, separat in der jeweiligen Formatdatei (wie z.B. 'Filmwandler_Format_mp4.txt' oder 'Filmwandler_Codec_Audio_aac.txt') definiert.
 Alle anderen Betriebssysteme, auf denen dieses Skript läuft, werden die nativen (internen) Codecs von FFmpeg verwenden.
 
 Sollte das Basis-Skript keine Formatdatei finden, dann wird es (egal welche Endung die Zieldatei beim Start des Skriptes bekommen hat) immer eine MP4 mit Hilfe der nativen/internen Codecs (AVC+AAC) erstellen.
-Also im Nofall braucht man nur die eine Datei "Filmwandler.sh", sonst nichts von hier (natürlich auch die Installationen von ffmpeg, ffprobe, mediainfo und mkvmerge), damit es läuft.
+Also im Notfall braucht man nur die eine Datei "Filmwandler.sh", sonst nichts von hier (natürlich auch die Installationen von ffmpeg, ffprobe, mediainfo und mkvmerge), damit es läuft.
 
 Leider sind einige von den nativen (internen) Codecs noch im Stadium "experimentell" (aber alle im Skript konfigurierten Codecs funktionieren). In den meisten Fällen erbringen die externen Codec-Bibliotheken bessere Ergebnisse.
 
