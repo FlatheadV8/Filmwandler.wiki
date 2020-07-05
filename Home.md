@@ -1,7 +1,7 @@
 # Welcome to the Filmwandler wiki!
 
 Mit diesem Skript kann man einen beliebigen Film in eines von 10 sehr verbreiteten Formaten umwandeln:
-  - MKV: mkv  + H.265/HEVC + AAC (DivX 10)
+  - MKV:    mkv  + H.265/HEVC + AAC (DivX 10)
   - MKV:    mkv  + VP9        + Opus (leider nur in Stereo aber mit Untertitel)
   - WebM:   webm + VP9        + Opus (leider nur in Stereo und ohne Untertitel)
   - MP4:    mp4  + H.264/AVC  + AAC => Fokus liegt auf hohe Kodiergeschwindigkeit
