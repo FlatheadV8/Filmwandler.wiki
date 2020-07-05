@@ -91,6 +91,7 @@ Der Film selbst geht, mit Werbepausen 110 Minute und enthält zwei Werbepausen. 
 Dann könnte beispielsweise das Kommando, bei dem am Ende nur der Film, ohne Werbung, rauskommt, so aussehen. Die Spielzeitangaben müssen dem Skript in Sekunden übergeben werden:
 
     ~/bin/Filmwandler.sh -q Aufnahme.mpeg -z meinFilm.webm -schnitt 300-1200,1500-3300,3500-6900
+    ~/bin/Filmwandler.sh -q Film_mit_Werbung.avi -z Film_ohne_Werbung.mp4 -schnitt 34-54,332-342,355-2469,2971-4543,5031-6228,6611-8554,8855-9363
 
 Nehmen wir an, wir möchten einen Film, der im Format 720x576 vorliegt und sowohl oben als auch unten einen schwarzen Balken hat (Breitwandfilm) und eine 16/9-Aufnahme enthält, von seinen schwarzen Balken befreien.
 
