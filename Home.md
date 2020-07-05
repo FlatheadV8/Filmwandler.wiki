@@ -2,7 +2,8 @@
 
 Mit diesem Skript kann man einen beliebigen Film in eines von 10 sehr verbreiteten Formaten umwandeln:
   - MKV: mkv  + H.265/HEVC + AAC (DivX 10)
-  - WebM:   webm + VP9        + Opus (leider nur in Stereo)
+  - MKV:    mkv  + VP9        + Opus (leider nur in Stereo aber mit Untertitel)
+  - WebM:   webm + VP9        + Opus (leider nur in Stereo und ohne Untertitel)
   - MP4:    mp4  + H.264/AVC  + AAC => Fokus liegt auf hohe Kodiergeschwindigkeit
   - AVCHD:  mts  + H.264/AVC  + AC3 => Fokus liegt auf Kompatibilität zur Blu-ray
   - AVI:    avi  + DivX5      + MP3
@@ -23,13 +24,14 @@ Die einzelnen Formate werden für unterschiedliche Anwendungsfälle empfohlen:
   - ogv: nicht so kompatibel wie AVI oder MP4 aber genauso frei wie WebM, benötigt aber wesentlich weniger Zeit/Rechenleistung beim Kodieren als WebM
   - mpeg: gleiche Codec-Kombination wie bei DVD, das braucht man eigentlich nicht mehr, nur verwenden, wenn das Ziel es verlangt;
   - mpg: gleiche Codec-Kombination wie bei VCD, das braucht man eigentlich nicht mehr, nur verwenden, wenn das Ziel es verlangt;
+
 ---
 
-Dieses Skript ist optimiert für FreeBSD, funktioniert aber auch auf Linux.
+Dieses Skript wurde auf FreeBSD entwickelt, funktioniert aber auch auf Linux (getestet auf Ubuntu).
 
 Da es Probleme zwischen der GPL und den Lizenzen vieler Codec-Bibliotheken gibt, ist es häufig problematisch diese Codec-Bibliotheken auf vielen Linux-Distributionen zu betreiben (z.B. den AAC-Encoder vom Frauenhofer Institut -> FDK_AAC, das ist der z.Z. Beste AAC-Encoder).
 
-Aus diesem Grund werden nur auf FreeBSD die externen Codec-Bibliotheken verwendet.
+Aus diesem Grund werden nur auf FreeBSD die externen Codec-Bibliotheken (per Voreinstellung) verwendet. Alle anderen Betriebssysteme, auf denen dieses Skript läuft, werden die nativen (internen) Codecs von FFmpeg verwenden.
 Man kann das aber nach eigenen Vorstellungen ändern bzw. erweitern, es wird für jedes einzelne Format, separat in der jeweiligen Formatdatei (wie z.B. 'Filmwandler_Format_mp4.txt' oder 'Filmwandler_Codec_Audio_aac.txt') definiert.
 Alle anderen Betriebssysteme, auf denen dieses Skript läuft, werden die nativen (internen) Codecs von FFmpeg verwenden.
 
@@ -69,33 +71,7 @@ Unter anderem besitzt dieses Skript Optionen, mit denen folgendes erreicht werde
 
 ---
 
-Welches Format am Ende rauskommen soll, wird über die Dateiendung des Dateinamens vom neuen Film festgelegt.
-
-Ein Test mit einem Ausschnitt von 20 Sekunden aus dem Film "Iron Man 3" (ca. 14 GB groß) im Format 1920x800, ergab folgende Werte ("-vq" steht für "Video-Qualität"):
-
-    MTS:
-    mit der Option "-vq" 0 dauert das enkodieren 55 Sekunden und ergibt eine 3072 kB große Datei
-    mit der Option "-vq" 1 dauert das enkodieren 71 Sekunden und ergibt eine 4096 kB große Datei
-    mit der Option "-vq" 2 dauert das enkodieren 71 Sekunden und ergibt eine 5120 kB große Datei
-    mit der Option "-vq" 3 dauert das enkodieren 71 Sekunden und ergibt eine 5120 kB große Datei
-    mit der Option "-vq" 4 dauert das enkodieren 74 Sekunden und ergibt eine 7168 kB große Datei
-    mit der Option "-vq" 5 dauert das enkodieren 96 Sekunden und ergibt eine 8192 kB große Datei
-    mit der Option "-vq" 6 dauert das enkodieren 118 Sekunden und ergibt eine 12288 kB große Datei
-    mit der Option "-vq" 7 dauert das enkodieren 174 Sekunden und ergibt eine 19456 kB große Datei
-    mit der Option "-vq" 8 dauert das enkodieren 247 Sekunden und ergibt eine 28672 kB große Datei
-    mit der Option "-vq" 9 dauert das enkodieren 361 Sekunden und ergibt eine 45056 kB große Datei
-
-    MP4:
-    mit der Option "-vq" 0 dauert das enkodieren 50 Sekunden und ergibt eine 3072 kB große Datei
-    mit der Option "-vq" 1 dauert das enkodieren 52 Sekunden und ergibt eine 4096 kB große Datei
-    mit der Option "-vq" 2 dauert das enkodieren 51 Sekunden und ergibt eine 4096 kB große Datei
-    mit der Option "-vq" 3 dauert das enkodieren 52 Sekunden und ergibt eine 5120 kB große Datei
-    mit der Option "-vq" 4 dauert das enkodieren 55 Sekunden und ergibt eine 6144 kB große Datei
-    mit der Option "-vq" 5 dauert das enkodieren 57 Sekunden und ergibt eine 7168 kB große Datei
-    mit der Option "-vq" 6 dauert das enkodieren 60 Sekunden und ergibt eine 9216 kB große Datei
-    mit der Option "-vq" 7 dauert das enkodieren 64 Sekunden und ergibt eine 12288 kB große Datei
-    mit der Option "-vq" 8 dauert das enkodieren 70 Sekunden und ergibt eine 17408 kB große Datei
-    mit der Option "-vq" 9 dauert das enkodieren 75 Sekunden und ergibt eine 25600 kB große Datei
+Welches Format am Ende rauskommen soll, wird über die Dateiendung des Dateinamens vom neuen Film festgelegt. Nur bei der Endung ".mpg" wird ggf. die Endung vom Skript in ".ts" geändert, wenn es nötig ist auf das Container-Format MPEG-TS umzustellen. Auch wird jede Dateiendung in ".mp4" geändert, die dem Skript nicht bekannt ist.
 
 ---
 
@@ -114,13 +90,13 @@ Der Film selbst geht, mit Werbepausen 110 Minute und enthält zwei Werbepausen. 
 
 Dann könnte beispielsweise das Kommando, bei dem am Ende nur der Film, ohne Werbung, rauskommt, so aussehen. Die Spielzeitangaben müssen dem Skript in Sekunden übergeben werden:
 
-    ~/bin/Filmwandler.sh -q Aufnahme.mpeg -z meinFilm.webm -schnitt '300-1200 1500-3300 3500-6900'
+    ~/bin/Filmwandler.sh -q Aufnahme.mpeg -z meinFilm.webm -schnitt 300-1200,1500-3300,3500-6900
 
 Nehmen wir an, wir möchten einen Film, der im Format 720x576 vorliegt und sowohl oben als auch unten einen schwarzen Balken hat (Breitwandfilm) und eine 16/9-Aufnahme enthält, von seinen schwarzen Balken befreien.
 
 Die Balken haben oben und unten jeweils eine höhe von 72 Bildpunkten (Pixel), dann könnte man das mit diesem Kommando beispielsweise erreichen:
 
-    ~/bin/Filmwandler.sh -q Aufnahme.mpeg -z meinFilm.webm -crop '720:432:0:72'
+    ~/bin/Filmwandler.sh -q Aufnahme.mpeg -z meinFilm.webm -crop 720:432:0:72
 
 Die Zahlen haben folgende Bedeutung:
 * 720: Breite vom eigentlichen Bild
@@ -134,7 +110,7 @@ Nehmen wir an, wir möchten einen Film, der im Format 1024x576 vorliegt und sowo
 
 Die Balken haben links und rechts jeweils eine breite von 128 Bildpunkten (Pixel), dann könnte man das mit diesem Kommando beispielsweise erreichen:
 
-    ~/bin/Filmwandler.sh -q Aufnahme.mpeg -z meinFilm.webm -crop '768:576:128:0'
+    ~/bin/Filmwandler.sh -q Aufnahme.mpeg -z meinFilm.webm -crop 768:576:128:0
 
 Die Zahlen haben folgende Bedeutung:
 * 768: Breite vom eigentlichen Bild
@@ -144,14 +120,14 @@ Die Zahlen haben folgende Bedeutung:
 
 ---
 
-Zum austesten, welche Parameter am besten sind, sollte die Option "-t" zusätzlich angehängt werden, damit wird das umrechnen in quadratische Pixel unterbunden. Dann ist es leichet abzuschätzen, wieviel Pixel es wirklich sind.
+Zum austesten, welche Parameter am besten sind, sollte die Option "-t" zusätzlich angehängt werden, damit wird das umrechnen in quadratische Pixel unterbunden. Dann ist es leichter abzuschätzen, wieviel Pixel es wirklich sind.
 
 ---
 
 Will man den Film am Ende in einem kleineren Format, dann kann man das wie folgt machen:
 
-    ~/bin/Filmwandler.sh -q Aufnahme.mpeg -z meinFilm.webm -crop '768:576:128:0' -soll_xmaly 640x480
-    ~/bin/Filmwandler.sh -q Aufnahme.mpeg -z meinFilm.webm -crop '768:576:128:0' -soll_xmaly VGA
+    ~/bin/Filmwandler.sh -q Aufnahme.mpeg -z meinFilm.webm -crop 768:576:128:0 -soll_xmaly 640x480
+    ~/bin/Filmwandler.sh -q Aufnahme.mpeg -z meinFilm.webm -crop 768:576:128:0 -soll_xmaly VGA
 
 ---
 
