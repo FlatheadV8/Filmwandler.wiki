@@ -1,18 +1,17 @@
 # Welcome to the Filmwandler wiki!
 
 Mit diesem Skript kann man einen beliebigen Film in diese sehr verbreiteten Formate umwandeln:
-  - 3GPP:   3g2   + H.263           + AAC  (128x96 176x144 352x288 704x576 1408x1152)
-  - 3GP:    3gp   + H.263           + AAC  (128x96 176x144 352x288 704x576 1408x1152)
-  - AVI:    avi   + H.263++         + MP3
-  - FLV:    flv   + Sorenson Spark  + MP3  (Sorenson Spark: H.263)
-  - AVCHD:  m2ts  + H.264/AVC       + AC3
-  - MKV:    mkv   + VP9             + Vorbis
-  - MP4:    mp4   + H.264/AVC       + AAC
-  - MPG:    mpg   + MPEG-1          + MP2
-  - MPEG:   mpeg  + MPEG-2          + AC3
-  - OGG:    ogg   + VP8             + Vorbis
-  - TS:     ts    + MPEG-TS         + AC3
-  - WebM:   webm  + AV1             + Opus (leider nur in Stereo und ohne Untertitel)
+  - 3GPP:   "3g2"   + "H.263"           + "AAC"  (128x96 176x144 352x288 704x576 1408x1152)
+  - 3GP:    "3gp"   + "H.263"           + "AAC"  (128x96 176x144 352x288 704x576 1408x1152)
+  - AVI:    "avi"   + "H.263++"         + "MP3"
+  - FLV:    "flv"   + "Sorenson Spark"  + "MP3"  (Sorenson Spark: H.263)
+  - AVCHD:  "m2ts"  + "H.264/AVC"       + "AC3"
+  - MKV:    "mkv"   + "VP9"             + "Vorbis"
+  - MP4:    "mp4"   + "H.264/AVC"       + "AAC"
+  - MPG:    "mpg"   + "MPEG-1/2"        + "MP2/AC3" (je nach Auflösung wird automatisch zwischen VCD- und DVD-Format ausgewählt)
+  - OGG:    "ogg"   + "VP8"             + "Vorbis"
+  - TS:     "ts"    + "MPEG-TS"         + "AC3"
+  - WebM:   "webm"  + "AV1"             + "Opus" (leider nur in Stereo und ohne Untertitel)
 
 Die einzelnen Formate werden für unterschiedliche Anwendungsfälle empfohlen:
   - MKV: das ist z.Z. der beste Kompromiss alle verfügbaren freien Formate;
