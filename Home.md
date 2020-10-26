@@ -135,6 +135,13 @@ Will man den Film am Ende in einem kleineren Format, dann kann man das wie folgt
     ~/bin/Filmwandler.sh -q Aufnahme.mpeg -z meinFilm.webm -crop 768:576:128:0 -soll_xmaly 640x480
     ~/bin/Filmwandler.sh -q Aufnahme.mpeg -z meinFilm.webm -crop 768:576:128:0 -soll_xmaly VGA
 
+Zur Zeit ist das MP4-Format das besten unterstütze Video-Format, leider ist es nicht komplett frei und kann nicht alle Untertitelformate (z.B. von einigen Blurays nicht) und das MKV-Format ist frei und kann alle Untertitelformate wird aber leider nicht so gut unterstützt.
+Wenn man nun von einem Film eine MP4- und eine MKV-Version erstellen möchte, geht das mit diesem Skript am schnellsten.
+   ~/bin/transkodieren.sh -q Aufnahme.mpeg -z meinFilm -crop 768:576:128:0 -soll_xmaly 640x480
+   ~/bin/transkodieren.sh -q Aufnahme.mpeg -z meinFilm -crop 768:576:128:0 -soll_xmaly VGA
+
+Das Skript "transkodieren.sh" versteht genau die gleichen Optionen wie das Skript "Filmwandler.sh".
+
 ---
 
         # Video- und Audio-Spur in ein HTML5-kompatibles Format transkodieren
@@ -332,8 +339,3 @@ Will man den Film am Ende in einem kleineren Format, dann kann man das wie folgt
         -soll_xmaly UHXGA               # 7680x4800
         -soll_xmaly WHUXGA              # 7680x4800
         -soll_xmaly QUHD                # 15360x8640
-
-
-
-
-Der Vorteil von WebM ist, dass es kompatibler ist, der Vorteil vom MKV ist, dass es alle Tonkanäle (nicht nur Stereo) und alle Untertitelformate verarbeiten kann.
