@@ -1,29 +1,34 @@
 # Welcome to the Filmwandler wiki!
 
-Mit diesem Skript kann man einen beliebigen Film in eines von 10 sehr verbreiteten Formaten umwandeln:
-  - MKV:    mkv  + H.265/HEVC + AAC (DivX 10)
-  - MKV:    mkv  + VP9        + Opus (leider nur in Stereo aber mit Untertitel)
-  - WebM:   webm + VP9        + Opus (leider nur in Stereo und ohne Untertitel)
-  - MP4:    mp4  + H.264/AVC  + AAC => Fokus liegt auf hohe Kodiergeschwindigkeit
-  - AVCHD:  mts  + H.264/AVC  + AC3 => Fokus liegt auf Kompatibilität zur Blu-ray
-  - AVI:    avi  + DivX5      + MP3
-  - FLV:    flv  + FLV        + MP3  (Sorenson Spark: H.263)
-  - 3GPP:   3gp  + H.263      + AAC  (128x96 176x144 352x288 704x576 1408x1152)
-  - OGG:    ogv  + Theora     + Vorbis
-  - MPEG:   mpeg + MPEG-2     + AC3
-  - MPG:    mpg  + MPEG-1     + MP2
+Mit diesem Skript kann man einen beliebigen Film in diese sehr verbreiteten Formate umwandeln:
+  - 3GPP:   3g2   + H.263           + AAC  (128x96 176x144 352x288 704x576 1408x1152)
+  - 3GP:    3gp   + H.263           + AAC  (128x96 176x144 352x288 704x576 1408x1152)
+  - AVI:    avi   + H.263++         + MP3
+  - FLV:    flv   + Sorenson Spark  + MP3  (Sorenson Spark: H.263)
+  - AVCHD:  m2ts  + H.264/AVC       + AC3
+  - MKV:    mkv   + VP9             + Vorbis
+  - MP4:    mp4   + H.264/AVC       + AAC
+  - MPG:    mpg   + MPEG-1          + MP2
+  - MPEG:   mpeg  + MPEG-2          + AC3
+  - OGG:    ogg   + VP8             + Vorbis
+  - TS:     ts    + MPEG-TS         + AC3
+  - WebM:   webm  + AV1             + Opus (leider nur in Stereo und ohne Untertitel)
 
 Die einzelnen Formate werden für unterschiedliche Anwendungsfälle empfohlen:
-  - mkv: das braucht man eigentlich nicht, wenn möglich (ohne Untertitel), dann lieber WebM verwenden;
-  - webm: hohe Kompatibilität und sehr kleine Dateien, benötigt aber zum kodieren sehr viel Zeit oder einen schnellen Rechner, ist sehr gut zum archivieren geeignet (es kann leider nur ein weniger verbreites Untertitelformat, das Untertitelformat von DVDs wird nicht unterstützt)
-  - mp4: sehr hohe Kompatibilität, benötigt zum kodieren relativ viel Zeit oder einen relativ schnellen Rechner
-  - mts: gleiche Codec-Kombination wie bei BluRay, benötigt zum kodieren relativ viel Zeit oder einen relativ schnellen Rechner
-  - avi: hohe Kompatibilität aber recht große Dateien, benötigt aber zum kodieren sehr wenig Zeit oder keinen besonders schnellen Rechner
+  - mkv: das ist z.Z. der beste Kompromiss alle verfügbaren freien Formate;
+  - webm: hohe Kompatibilität und sehr kleine Dateien, benötigt aber zum kodieren sehr viel Zeit oder einen schnellen Rechner, ist sehr gut zum archivieren geeignet (es kann leider nur ein weniger verbreites Untertitelformat, das Untertitelformat von DVDs und den meisten BDs wird nicht unterstützt); leider sind sowohl der Video- als auch der Audio-Kodek noch in der Entwicklung und noch nicht fertig, der AV1-Video-Kodek ist noch viel zu langsam und der Opus-Audio-Kodek kann z.Z. nur Stereo
+  - mp4: sehr hohe Kompatibilität, es ist das z.Z. am besten unterstützte Format, man kan diese Filme direkt in einem modernen Browser (z.B. Firefox) abspielen, ganz ohne separatem Player
+  - mts: gleiche Codec-Kombination wie bei BluRay
+  - avi: hohe Kompatibilität aber recht große Dateien, benötigt aber zum kodieren sehr wenig Zeit
   - flv: das braucht man eigentlich nicht mehr, nur verwenden, wenn das Ziel es verlangt;
   - 3gp: das braucht man eigentlich nicht mehr, nur verwenden, wenn das Ziel es verlangt;
-  - ogv: nicht so kompatibel wie AVI oder MP4 aber genauso frei wie WebM, benötigt aber wesentlich weniger Zeit/Rechenleistung beim Kodieren als WebM
-  - mpeg: gleiche Codec-Kombination wie bei DVD, das braucht man eigentlich nicht mehr, nur verwenden, wenn das Ziel es verlangt;
-  - mpg: gleiche Codec-Kombination wie bei VCD, das braucht man eigentlich nicht mehr, nur verwenden, wenn das Ziel es verlangt;
+  - ogg: nicht so kompatibel wie AVI oder MP4 aber genauso frei wie MKV und (fast) genauso frei wie WebM, benötigt aber wesentlich weniger Zeit/Rechenleistung beim Kodieren als WebM
+  - mpg: das braucht man eigentlich nicht mehr, nur verwenden, wenn das Ziel es verlangt;
+
+Meine derzeitige Empfehlung (2020):
+  - mp4: weil es sehr gut von Konsumerelektronik und anderer Software unterstützt wird, kann aber nicht alle BD-Untertitelformate
+  - mkv: weil es frei ist und alles kann
+  - webm: später, wenn die verwendeten Kodeks (AV1 und Opus) ausgereift sind
 
 ---
 
@@ -79,7 +84,7 @@ Hier ein paar Beispiel, wie das Skript verwendet werden kann:
 
     ~/bin/Filmwandler.sh -q einFilm.mpeg -z meinNeuerFilm.mp4
     ~/bin/Filmwandler.sh -q einFilm.mpeg -z meinNeuerFilm.mkv
-    ~/bin/Filmwandler.sh -q einFilm.mpeg -z meinNeuerFilm.ogv
+    ~/bin/Filmwandler.sh -q einFilm.mpeg -z meinNeuerFilm.ogg
     ~/bin/Filmwandler.sh -q einFilm.mpeg -z meinNeuerFilm.webm
     ~/bin/Filmwandler.sh -q einFilm.mpeg -z meinNeuerFilm.avi
     ~/bin/Filmwandler.sh -q einFilm.mpeg -z meinNeuerFilm.3gp
@@ -329,26 +334,6 @@ Will man den Film am Ende in einem kleineren Format, dann kann man das wie folgt
         -soll_xmaly QUHD                # 15360x8640
 
 
-### einen Film in MP4 + MKV/WebM umwandeln
 
-will man einem Film eine MP4- und eine MKV-Version (wenn es Untertitel gibt, dann MKV, wenn es keine gibt, dann WebM) haben, bei der die 4. Tonspur (Deutsch) an die erste Stelle verschoben wird, dann würde das beispielsweise so aussehen:
-  > Film2MP4+MKV_WebM.sh -q Film.mpg -z Film -ton 3,0,1,2,4
 
-will man aus einem Film einen Ausschnitt als MP4- und als MKV-Version (wenn es Untertitel gibt, dann MKV, wenn es keine gibt, dann WebM) haben, dann würde das beispielsweise so aussehen:
-  > Film2MP4+MKV_WebM.sh -q Film.mpg -z Film -schnitt "3538.9-3553.2"
-
-will man in dem Ausschnitt auch die Tonspuren vertauschen (wie im Beispiel oben), dann würde das beispielsweise so aussehen:
-  > Film2MP4+MKV_WebM.sh -q Film.mpg -z Filmausschnitt -schnitt "3538.9-3553.2" -ton 3,0,1,2,4
-  > ls -1
-  Film.mpg
-  Filmausschnitt.mp4
-  Filmausschnitt.mkv
-
-oder (wenn der Film keine Untertitel enthält)
-
-  > ls -1
-  Film.mpg
-  Filmausschnitt.mp4
-  Filmausschnitt.webm
-
-Der Vorteil von WebM ist, dass es kompatibler ist, der Vorteil vom MKV ist, dass es alle Untertitelformate verarbeiten kann.
+Der Vorteil von WebM ist, dass es kompatibler ist, der Vorteil vom MKV ist, dass es alle Tonkanäle (nicht nur Stereo) und alle Untertitelformate verarbeiten kann.
