@@ -26,9 +26,9 @@ Die einzelnen Formate werden für unterschiedliche Anwendungsfälle empfohlen:
   - mpg: das braucht man eigentlich nicht mehr, nur verwenden, wenn das Ziel es verlangt;
 
 Meine derzeitige Empfehlung (2020):
-  - mp4: weil es sehr gut von Konsumerelektronik und anderer Software unterstützt wird, kann aber nicht alle BD-Untertitelformate
-  - mkv: weil es frei ist und alles kann
-  - webm: später, wenn die verwendeten Kodeks (AV1 und Opus) ausgereift sind
+  - MP4: weil es sehr gut von Konsumerelektronik und anderer Software unterstützt wird, kann aber nicht alle BD-Untertitelformate
+  - MKV: weil es frei ist und alles kann, besonders hinsichtlich der Untertitelunterstützung ist dieses das Beste Format
+  - WebM: später würde ich hiermit MP4 ersätzen, wenn die verwendeten Kodeks (AV1 und Opus) ausgereift sind, es wird aber auf absehbare Zeit nur ein einziges Untertitelformat unterstützen
 
 ---
 
