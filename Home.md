@@ -15,15 +15,16 @@ Mit diesem Skript kann man einen beliebigen Film in diese sehr verbreiteten Form
   - WebM:   webm  + AV1             + Opus (leider nur in Stereo und ohne Untertitel)
 
 Die einzelnen Formate werden für unterschiedliche Anwendungsfälle empfohlen:
-  - mkv: das ist z.Z. der beste Kompromiss alle verfügbaren freien Formate;
-  - webm: hohe Kompatibilität und sehr kleine Dateien, benötigt aber zum kodieren sehr viel Zeit oder einen schnellen Rechner, ist sehr gut zum archivieren geeignet (es kann leider nur ein weniger verbreites Untertitelformat, das Untertitelformat von DVDs und den meisten BDs wird nicht unterstützt); leider sind sowohl der Video- als auch der Audio-Kodek noch in der Entwicklung und noch nicht fertig, der AV1-Video-Kodek ist noch viel zu langsam und der Opus-Audio-Kodek kann z.Z. nur Stereo
-  - mp4: sehr hohe Kompatibilität, es ist das z.Z. am besten unterstützte Format, man kan diese Filme direkt in einem modernen Browser (z.B. Firefox) abspielen, ganz ohne separatem Player
-  - mts: gleiche Codec-Kombination wie bei BluRay
-  - avi: hohe Kompatibilität aber recht große Dateien, benötigt aber zum kodieren sehr wenig Zeit
-  - flv: das braucht man eigentlich nicht mehr, nur verwenden, wenn das Ziel es verlangt;
-  - 3gp: das braucht man eigentlich nicht mehr, nur verwenden, wenn das Ziel es verlangt;
-  - ogg: nicht so kompatibel wie AVI oder MP4 aber genauso frei wie MKV und (fast) genauso frei wie WebM, benötigt aber wesentlich weniger Zeit/Rechenleistung beim Kodieren als WebM
-  - mpg: das braucht man eigentlich nicht mehr, nur verwenden, wenn das Ziel es verlangt;
+  - MKV: das ist z.Z. der beste Kompromiss alle verfügbaren freien Formate;
+  - WebM: hohe Kompatibilität und sehr kleine Dateien, benötigt aber zum kodieren sehr viel Zeit oder einen schnellen Rechner, ist sehr gut zum archivieren geeignet (es kann leider nur ein weniger verbreites Untertitelformat, das Untertitelformat von DVDs und den meisten BDs wird nicht unterstützt); leider sind sowohl der Video- als auch der Audio-Kodek noch in der Entwicklung und noch nicht fertig, der AV1-Video-Kodek ist noch viel zu langsam und der Opus-Audio-Kodek kann z.Z. nur Stereo
+  - MP4: sehr hohe Kompatibilität, es ist das z.Z. am besten unterstützte Format, man kan diese Filme direkt in einem modernen Browser (z.B. Firefox) abspielen, ganz ohne separatem Player
+  - AVCHD: gleiche Codec-Kombination wie bei BluRay
+  - AVI: hohe Kompatibilität aber recht große Dateien, benötigt aber zum kodieren sehr wenig Zeit
+  - FLV: das braucht man eigentlich nicht mehr, nur verwenden, wenn das Ziel es verlangt;
+  - 3GPP: das braucht man eigentlich nicht mehr, nur verwenden, wenn das Ziel es verlangt;
+  - 3GP: das braucht man eigentlich nicht mehr, nur verwenden, wenn das Ziel es verlangt;
+  - OGG: nicht so kompatibel wie AVI oder MP4 aber genauso frei wie MKV und (fast) genauso frei wie WebM, benötigt aber wesentlich weniger Zeit/Rechenleistung beim Kodieren als WebM
+  - MPG: das braucht man eigentlich nicht mehr, nur verwenden, wenn das Ziel es verlangt;
 
 Meine derzeitige Empfehlung (2020):
   - MP4: weil es sehr gut von Konsumerelektronik und anderer Software unterstützt wird, kann aber nicht alle BD-Untertitelformate
