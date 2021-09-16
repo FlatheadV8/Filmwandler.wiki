@@ -38,10 +38,9 @@ Da es Probleme zwischen der GPL und den Lizenzen vieler Codec-Bibliotheken gibt,
 
 Aus diesem Grund werden nur auf FreeBSD die externen Codec-Bibliotheken (per Voreinstellung) verwendet. Alle anderen Betriebssysteme, auf denen dieses Skript läuft, werden die nativen (internen) Codecs von FFmpeg verwenden.
 Man kann das aber nach eigenen Vorstellungen ändern bzw. erweitern, es wird für jedes einzelne Format, separat in der jeweiligen Formatdatei (wie z.B. 'Filmwandler_Format_mp4.txt' oder 'Filmwandler_Codec_Audio_aac.txt') definiert.
-Alle anderen Betriebssysteme, auf denen dieses Skript läuft, werden die nativen (internen) Codecs von FFmpeg verwenden.
 
 Sollte das Basis-Skript keine Formatdatei finden, dann wird es (egal welche Endung die Zieldatei beim Start des Skriptes bekommen hat) immer eine MP4 mit Hilfe der nativen/internen Codecs (AVC+AAC) erstellen.
-Also im Notfall braucht man nur die eine Datei "Filmwandler.sh", sonst nichts von hier (natürlich auch die Installationen von ffmpeg, ffprobe, mediainfo und mkvmerge), damit es läuft.
+Also im Notfall braucht man nur die eine Datei "Filmwandler.sh", sonst nichts von hier (natürlich auch die Installationen von ffmpeg, ffprobe und mkvmerge), damit es läuft.
 
 Leider sind einige von den nativen (internen) Codecs noch im Stadium "experimentell" (aber alle im Skript konfigurierten Codecs funktionieren). In den meisten Fällen erbringen die externen Codec-Bibliotheken bessere Ergebnisse.
 
