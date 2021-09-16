@@ -109,6 +109,11 @@ Die Balken haben oben und unten jeweils eine höhe von 72 Bildpunkten (Pixel), d
 
     ~/bin/Filmwandler.sh -q Aufnahme.mpeg -z meinFilm.webm -crop 720:432:0:72
 
+Da kaum jemand auf anhieb genau die richtigen CROP-Werte kennt und fast jeder probieren muß ob er die richtigen Werte eingegeben hat, kann das testen bei einigen Filmen unnötig lange dauern.
+Aus diesem Grund wurde eine "TEST"-Option ("-t") hinzugefügt, damit wird deutlich schneller aber mit geringer Qualität kodiert:
+
+    ~/bin/Filmwandler.sh -q Aufnahme.mpeg -z meinFilm.webm -crop 720:432:0:72 -t
+
 Die Zahlen haben folgende Bedeutung:
 * 720: Breite vom eigentlichen Bild
 * 432: Höhe vom eigentlichen Bild
