@@ -14,9 +14,9 @@ Mit diesem Skript kann man einen beliebigen Film in diese sehr verbreiteten Form
   - WebM:   "webm"  + "AV1"             + "Opus" (leider nur in Stereo und ohne Untertitel)
 
 Die einzelnen Formate werden für unterschiedliche Anwendungsfälle empfohlen:
-  - MKV: das ist z.Z. der beste Kompromiss alle verfügbaren freien Formate;
+  - MKV: das ist z.Z. der beste Kompromiss aller verfügbaren freien Formate;
   - WebM: hohe Kompatibilität und sehr kleine Dateien, benötigt aber zum kodieren sehr viel Zeit oder einen schnellen Rechner, ist sehr gut zum archivieren geeignet (es kann leider nur ein weniger verbreites Untertitelformat, das Untertitelformat von DVDs und den meisten BDs wird nicht unterstützt); leider sind sowohl der Video- als auch der Audio-Kodek noch in der Entwicklung und noch nicht fertig, der AV1-Video-Kodek ist noch viel zu langsam und der Opus-Audio-Kodek kann z.Z. nur Stereo
-  - MP4: sehr hohe Kompatibilität, es ist das z.Z. am besten unterstützte Format, man kan diese Filme direkt in einem modernen Browser (z.B. Firefox) abspielen, ganz ohne separatem Player
+  - MP4: sehr hohe Kompatibilität, es ist das z.Z. am besten unterstützte Format, man kann diese Filme direkt in einem modernen Browser (z.B. Firefox) abspielen, ganz ohne separatem Player
   - AVCHD: gleiche Codec-Kombination wie bei BluRay
   - AVI: hohe Kompatibilität aber recht große Dateien, benötigt aber zum kodieren sehr wenig Zeit
   - FLV: das braucht man eigentlich nicht mehr, nur verwenden, wenn das Ziel es verlangt;
@@ -58,6 +58,12 @@ Will man nicht, dass das Originalformat auf eines der Standardformate geändert 
 Das Skript besitzt viele weitere nützliche Optionen, siehe:
 
     ~/bin/Filmwandler.sh -h
+
+ein paar einfache Beispiele:
+
+    ~/bin/Filmwandler.sh -q Aufnahme.mpeg -z meinFilm.mp4
+    ~/bin/Filmwandler.sh -q Aufnahme.mpeg -z meinFilm.mp4 -titel "Mein Film"
+    ~/bin/Filmwandler.sh -q Aufnahme.mpeg -z meinFilm.mp4 -titel "Mein Film" -k 'Hier kann ein Kommentar oder eine Beschreibung zum Film stehen'
 
 mit den beiden folgenden Kommandos können Filme erzeugt werden, die auch auf dem "iPad", "iPad2" und "iPad mini"
 abspielbar sind:
