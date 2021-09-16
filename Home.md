@@ -54,9 +54,9 @@ Will man nicht, dass das Originalformat auf eines der Standardformate geändert 
     ~/bin/Filmwandler.sh -q Originalfilm.avi -z HTML5_kompatibler_Film.mp4 -orig_dar ja
 .
 
-    -q              -> Quell-Datei
-    -z              -> Ziel-Datei
-    -orig_dar ja    -> originales "Display Aspect Ratio" (Seitenverhältnis des Bildes) soll unverändert bleiben
+    -q           -> Quell-Datei
+    -z           -> Ziel-Datei
+    -orig_dar    -> originales "Display Aspect Ratio" (Seitenverhältnis des Bildes) soll unverändert bleiben
 
 ---
 
