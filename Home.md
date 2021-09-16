@@ -52,6 +52,11 @@ Außer bei AVI- und 3GPP-Filmen werden automatisch die Bildauflösungen so umger
 Will man nicht, dass das Originalformat auf eines der Standardformate geändert wird, dann kann man den Parameter "-orig_dar" setzen. Es ist nicht wichtig was man ihm übergibt, sobald er benutzt wird (auch mit dem Wert "nein"), dann wird er aktiv.
 
     ~/bin/Filmwandler.sh -q Originalfilm.avi -z HTML5_kompatibler_Film.mp4 -orig_dar ja
+.
+
+    -q              -> Quell-Datei
+    -z              -> Ziel-Datei
+    -orig_dar ja    -> originales "Display Aspect Ratio" (Seitenverhältnis des Bildes) soll unverändert bleiben
 
 ---
 
