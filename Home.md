@@ -120,6 +120,8 @@ Die Zahlen haben folgende Bedeutung:
 * 0: am linken Rand gibt es keinen schwarzen Balken
 * 72: oben hat der schwarze Balken eine Höhe von 72 Bildpunkten (Pixel)
 
+Hat man die richtigen CROP-Werte ermittelt, dann sollte man den Film ohne "-t" transkodieren, um die beste Qualität zu bekommen.
+
 ---
 
 Nehmen wir an, wir möchten einen Film, der im Format 1024x576 vorliegt und sowohl links als auch rechts einen schwarzen Balken hat (alter Film im neuen Format) und eine 4/3-Aufnahme enthält, von seinen schwarzen Balken befreien.
