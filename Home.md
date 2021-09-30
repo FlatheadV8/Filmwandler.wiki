@@ -1,5 +1,7 @@
 # Welcome to the Filmwandler wiki!
 
+    ~/bin/Filmwandler.sh -q Film.mpeg -z Film.mp4 -titel "Titel vom Film" -k "Kommentar zum Film, ggf. aus Wikipedia oder ImDB"
+
 Mit diesem Skript kann man einen beliebigen Film in diese sehr verbreiteten Formate umwandeln:
   - 3GPP:   "3g2"   + "H.263"           + "AAC"  (128x96 176x144 352x288 704x576 1408x1152)
   - 3GP:    "3gp"   + "H.263"           + "AAC"  (128x96 176x144 352x288 704x576 1408x1152)
