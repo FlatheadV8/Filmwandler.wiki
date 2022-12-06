@@ -9,7 +9,7 @@ Mit diesem Skript kann man einen beliebigen Film in diese sehr verbreiteten Form
   - FLV:    "flv"   + "Sorenson Spark"  + "MP3"  (Sorenson Spark: H.263)
   - AVCHD:  "m2ts"  + "H.264/AVC"       + "AC3"
   - MKV:    "mkv"   + "VP9"             + "Vorbis"
-  - MP4:    "mp4"   + "H.264/AVC"       + "AAC"
+  - MP4:    "mp4"   + "H.264/AVC"       + "AAC"  (dieses ist z.Z. das kompatibelste Format von allen)
   - MPG:    "mpg"   + "MPEG-1/2"        + "MP2/AC3" (je nach Auflösung wird automatisch zwischen VCD- und DVD-Format ausgewählt)
   - OGG:    "ogg"   + "VP8"             + "Vorbis"
   - TS:     "ts"    + "MPEG-TS"         + "AC3"
@@ -98,9 +98,12 @@ Hier ein paar Beispiel, wie das Skript verwendet werden kann:
     ~/bin/Filmwandler.sh -q einFilm.mpeg -z meinNeuerFilm.mp4
     ~/bin/Filmwandler.sh -q einFilm.mpeg -z meinNeuerFilm.mkv
     ~/bin/Filmwandler.sh -q einFilm.mpeg -z meinNeuerFilm.ogg
-    ~/bin/Filmwandler.sh -q einFilm.mpeg -z meinNeuerFilm.webm
     ~/bin/Filmwandler.sh -q einFilm.mpeg -z meinNeuerFilm.avi
     ~/bin/Filmwandler.sh -q einFilm.mpeg -z meinNeuerFilm.3gp
+
+Weil WebM nur ein recht selten benutztes Untertitelformat benutzen kann, sollte man immer dann, wenn man es nicht genau weiß, auch die Untertitel deaktivieren, weil sonst der Transkodierforgang nicht durchgeführt werden kann:
+
+    ~/bin/Filmwandler.sh -q einFilm.mpeg -z meinNeuerFilm.webm -u =0
 
 Angenommen, wir haben eine Aufnahme aus dem TV mitgeschnitten, die Aufnahme beginnt 5 Minuten vor dem eigentlichen Film und endet 10 Minuten nach dem eigentlichen Film.
 
@@ -230,17 +233,16 @@ Das Skript "transkodieren.sh" versteht genau die gleichen Optionen wie das Skrip
         # Hier werden zwei Teile (432-520 und 833.5-1050) aus dem vorliegenden
         # Film entfernt bzw. drei Teile (8.5-432 und 520-833.5 und 1050-1280)
         # aus dem vorliegenden Film zu einem neuen Film zusammengesetzt.
-        -schnitt '8.5-432 520-833.5 1050-1280'
+        -schnitt 8.5-432,520-833.5,1050-1280
 
         # will man z.B. von einem 4/3-Film, der als 16/9-Film (720x576)
         # mit schwarzen Balken an den Seiten, diese schwarzen Balken entfernen,
         # dann könnte das zum Beispiel so gemacht werden:
-        -crop '540:576:90:0'
+        -crop 540:576:90:0
 
         # die gewünschte Bildauflösung des neuen Filmes
-        -soll_xmaly 720x576             # deutscher Parametername
-        -out_xmaly 720x480              # englischer Parametername
-        -soll_xmaly 965x543             # frei wählbares Bildformat kann angegeben werden
+        -soll_xmaly HDTV                # das Bildformat kann mit dem entsprechenden Namen angegeben werden
+        -soll_xmaly 720x576             # das Bildformat kann auch mit den daneben stehenden Zahlenkombination angegeben werden
 
         -soll_xmaly SQCIF               # 128x96  - es ist ein h263-Format
         -soll_xmaly QQVGA               # 160x120
