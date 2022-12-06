@@ -364,17 +364,17 @@ Das Skript "transkodieren.sh" versteht genau die gleichen Optionen wie das Skrip
 
 Hat man einen Film im AVI-Format, bei dem aber leider der Index beschädigt ist, dann kann man wie folgt, den Film in kürzester Zeit reparieren, in dem man den Inhalt einfach in einen anderen Container schreibt, der nicht so empfindlich ist.
 Zu diesem Zweck ist dieses Skript geschrieben worden, es verpackt den Inhalt aus der AVI-Datei in eine MKV-Datei:
+
     ~/bin/Filmwandler_zu_MKV-Kontainer.sh -q Film.avi
 
 Es ist auch möglich den Titel bzw. den Kommentar des Filmes zu überschreiben:
+
     ~/bin/Filmwandler_zu_MKV-Kontainer.sh -q Film.avi
     ~/bin/Filmwandler_zu_MKV-Kontainer.sh -q Film.avi -titel "Der Film"
     ~/bin/Filmwandler_zu_MKV-Kontainer.sh -q Film.avi -k "FSK 0 / Dieser Film ist frei erfunden und jede Ähnlichkeit ist reiner Zufall."
     ~/bin/Filmwandler_zu_MKV-Kontainer.sh -q Film.avi -titel "Der Film" -k "FSK 0 / Dieser Film ist frei erfunden und jede Ähnlichkeit ist reiner Zufall."
 
-Will man einen WebM-Film mit VP9-Codec und nicht mit AV1-Codec haben, dann baut man sich erst einen MKV-Film (der enthält VP9+Vorbis) und ändert dann den Container mit diesem Skript (hierbei werden aber auch die Untertitelspuren entfernt):
-    ~/bin/Filmwandler_zu_WebM-Kontainer.sh
+Will man einen hiermit erzeugten MKV-Film im Browser ansehen, dann braucht man nur den Container vom MKV- ins WebM-Format zu ändern und dabei sicherheitshalber noch die Untertitel entfernen und schon läuft er auch in jedem modernen Web-Browser. Leider muß man die Untertitel entfernen, weil WebM nur ein recht seltenes Untertitelformat unterstützt. Die meisten werden von WebM nicht unterstützt. MKV kann zwar alle aber die Web-Browser unterstützen MKV leider noch nicht.
 
-...oder man verwendet dieses Skript, das tut beides mit einem Aufruf.
-Dieses ist das einzige Skript, bei dem die Endung für den gewünschten Filmnamen ("-z meinFilm") nie mit angegeben werden sollte:
-    ~/bin/Filmwandler_transkodieren.sh -q Aufnahme.mpeg -z meinFilm -titel "Mein Film" -k 'Hier kann ein Kommentar oder eine Beschreibung zum Film stehen'
+    ~/bin/Filmwandler_zu_WebM-Kontainer.sh -q Film.mkv -u =0
+    ~/bin/Filmwandler_zu_WebM-Kontainer.sh -q Film.mkv -titel "Der Film" -u =0
