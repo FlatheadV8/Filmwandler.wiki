@@ -380,3 +380,18 @@ Will man einen hiermit erzeugten MKV-Film im Browser ansehen, dann braucht man n
 
     ~/bin/Filmwandler_zu_WebM-Kontainer.sh -q Film.mkv -u =0
     ~/bin/Filmwandler_zu_WebM-Kontainer.sh -q Film.mkv -titel "Der Film" -u =0
+
+Das Format (welche Audio- und Video-Codecs in einen Container rein kommen) ist normalerweise durch die Dateiendung der Ziel-Datei vorgegeben. Also, wenn man einen MKV-Film transkodieren möchte, dann werden dort die Codecs drin sein, die laut der Vorgabe in einen MKV-Container eingebettet werden -> der Video-Codec "VP9" und der Audio-Codec "Vorbis".
+Diese Vorgabe kann mit dieser Option überschrieben werden. Übergibt man der Option "-format" eine andere Dateiendung, dann werden in dem angegeben Container die Codecs eingebettet, die laut Vorgabe in den Container rein kommen, den man dann mit der Option "-format" angegeben hat. Natürlich können nicht alle Codecs in alle möglichen Container eingebettet werden, deshalb gibt es ja die Vorgabeeinstellungen. Dafür dass das funktioniert, musst Du aufpassen!
+Als Tipp: "Der einzige Container, der alle Codecs kann, ist der MKV-Kontainer!"
+
+z.B.:
+
+Will man einen Film in das MKV-Format transkodieren, dann sind die vorgegebenen Codecs dafür VP9+Vorbis.
+
+    ~/bin/Filmwandler_zu_WebM-Kontainer.sh -q Film.mkv -z Film.mkv -u =0
+
+Für das WebM-Format sind die vorgegebenen Codecs dafür AV1+Opus.
+Will man jetzt aber einen WebM-Film mit den Codes eines MKV-Films erstellen, dann benötigt man die Option "-format mkv".
+
+    ~/bin/Filmwandler_zu_WebM-Kontainer.sh -q Film.mkv -z Film.webm -format mkv -u =0
