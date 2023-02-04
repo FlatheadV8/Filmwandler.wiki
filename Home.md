@@ -396,17 +396,17 @@ Will man jetzt aber einen WebM-Film mit den Codes eines MKV-Films erstellen, dan
 
     ~/bin/Filmwandler_zu_WebM-Kontainer.sh -q Film.mkv -z Film.webm -format mkv -u =0
 
-Es ist auch möglich den Namen für die Sprache einer Ton- oder Untertitelspur zu setzen bzw. zu überschreiben. Hierfür werden die Sprach-Kürzel nach ISO-639-1-Codes (https://de.wikipedia.org/wiki/Liste_der_ISO-639-1-Codes) verwendet:
+Es ist auch möglich den Namen für die Sprache einer Ton- oder Untertitelspur zu setzen bzw. zu überschreiben. Hierfür werden die Sprach-Kürzel nach ISO-639-2-Codes (https://de.wikipedia.org/wiki/Liste_der_ISO-639-2-Codes) verwendet:
 
-    Deutsch:     deu
+    Chinesisch:  chi / zho
+    Deutsch:     deu / ger
     Englisch:    eng
-    Französisch: fra
-    Spanisch:    spa
+    Französisch: fra / fre
     Italienisch: ita
-    Russisch:    rus
-    Türkisch:    tur
     Japanisch:   jpn
-    Chinesisch:  zho
+    Russisch:    rus
+    Spanisch:    spa
+    Türkisch:    tur
 
 Beispiel:
 
