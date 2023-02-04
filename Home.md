@@ -395,3 +395,19 @@ Für das WebM-Format sind die vorgegebenen Codecs dafür AV1+Opus.
 Will man jetzt aber einen WebM-Film mit den Codes eines MKV-Films erstellen, dann benötigt man die Option "-format mkv".
 
     ~/bin/Filmwandler_zu_WebM-Kontainer.sh -q Film.mkv -z Film.webm -format mkv -u =0
+
+Es ist auch möglich den Namen für die Sprache einer Ton- oder Untertitelspur zu setzen bzw. zu überschreiben. Hierfür werden die Sprach-Kürzel nach ISO-639-1-Codes (https://de.wikipedia.org/wiki/Liste_der_ISO-639-1-Codes) verwendet:
+
+    Deutsch:     deu
+    Englisch:    eng
+    Französisch: fra
+    Spanisch:    spa
+    Italienisch: ita
+    Russisch:    rus
+    Türkisch:    tur
+    Japanisch:   jpn
+    Chinesisch:  zho
+
+Beispiel:
+
+    > ~/bin/Filmwandler_transkodieren.sh -q UNCHARTED_1.mpg -z Uncharted -titel Uncharted -k "FSK 12 / 2022 / 116 Minuten / tt1464335 / Die Geschichte ist eine Vorgeschichte zu den Spielen, in der Holland als jüngerer Drake in der Hauptrolle spielt und uns Details darüber zeigt, wie er gekommen ist, um Sully zu treffen und sich mit ihm anzufreunden." -ton 1:deu,0:eng -standard_ton 0 -u 1:deu,2:eng,0:tur
