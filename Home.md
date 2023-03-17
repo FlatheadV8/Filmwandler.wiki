@@ -1,5 +1,19 @@
 # Welcome to the Filmwandler wiki!
 
+Als erstes läd man sich das neueste Archiv vom Filmwandler runter und entpakt es in ein Verzeichnis, welches im PATH liegt (z.B. ~/bin/ oder /usr/local/bin/).
+
+    wget https://github.com/FlatheadV8/Filmwandler/archive/refs/tags/v7.3.1.tar.gz
+    tar xzf v7.3.1.tar.gz -C /tmp/
+
+Dateien ins lokale BIN-Verzeichnis verschieben:
+    mkdir -p ~/bin/
+    mv /tmp/Filmwandler-7.3.1/* ~/bin/
+
+oder systemweit:
+    mv /tmp/Filmwandler-7.3.1/* /usr/local/bin/
+
+Und dann kann es losgehen...
+
     ~/bin/Filmwandler.sh -q Original_Film.mpeg -z Neuer_Film.mp4 -titel "Titel vom Film" -k "Kommentar zum Film, ggf. aus Wikipedia oder ImDB"
 
 Mit diesem Skript kann man einen beliebigen Film in diese sehr verbreiteten Formate umwandeln:
