@@ -1,6 +1,6 @@
 # Welcome to the Filmwandler wiki!
 
-Als erstes läd man sich das neueste Archiv vom Filmwandler runter und entpakt es in ein Verzeichnis, welches im PATH liegt (z.B. ~/bin/ oder /usr/local/bin/).
+Als erstes läd man sich das neueste Archiv vom Filmwandler runter und entpackt es in ein Verzeichnis, welches im PATH liegt (z.B. ~/bin/ oder /usr/local/bin/).
 
     wget https://github.com/FlatheadV8/Filmwandler/archive/refs/tags/v7.3.1.tar.gz
     tar xzf v7.3.1.tar.gz -C /tmp/
