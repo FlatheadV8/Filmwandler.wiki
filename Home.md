@@ -494,6 +494,8 @@ Die Option ''-u =0'' entfernt alle Untertitelspuren:
 
     ~/bin/Filmwandler.sh -q Original_Film.mpeg -z Neuer_Film.mkv -ton 4,5,6,7,0,1,2,3,8 -u =0
 
+**Only VP8 or VP9 or AV1 video and Vorbis or Opus audio and WebVTT subtitles are supported for WebM.**
+
 Mit den Optionen ''-standard_ton 0 -standard_u 0'' setzt man die jeweils erste Spurt (Zählweise beginnt, wie immer, mit ''0'') als Voreinstellung:
 
     ~/bin/Filmwandler.sh -q Original_Film.mpeg -z Neuer_Film.mkv -ton 4,5,6,7,0,1,2,3,8 -u 1,2,0,3,4,5 -standard_ton 0 -standard_u 0
