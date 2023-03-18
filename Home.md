@@ -125,6 +125,8 @@ Weil WebM nur ein recht selten benutztes Untertitelformat benutzen kann, sollte 
 
     ~/bin/Filmwandler.sh -q einFilm.mpeg -z meinNeuerFilm.webm -u =0
 
+**Only VP8 or VP9 or AV1 video and Vorbis or Opus audio and WebVTT subtitles are supported for WebM.**
+
 Angenommen, wir haben eine Aufnahme aus dem TV mitgeschnitten, die Aufnahme beginnt 5 Minuten vor dem eigentlichen Film und endet 10 Minuten nach dem eigentlichen Film.
 
 Der Film selbst geht, mit Werbepausen 110 Minute und enthält zwei Werbepausen. Die erste Werbepause beginnt in dieser Aufnahme nach 20 Minuten und dauert 5 Minuten, die zweite Werbepause geht in dieser Aufnahme von Spielminute 55 und dauert auch 5 Minuten lang.
