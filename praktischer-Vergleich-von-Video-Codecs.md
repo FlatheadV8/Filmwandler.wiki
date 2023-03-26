@@ -6,12 +6,12 @@
 
 Diese Werte wurden mit dem Filmwandler in der Version v7.3.3 ermittelt.
 
-| Transkodiervorgang         | Filmeigenschaften                   | Größe der erstellten Dateien  | Transkodierdauer                    |
-|----------------------------|-------------------------------------|-------------------------------|-------------------------------------|
-| Quellmaterial von **OTR**  (AVI+AVC+MP3)   | 1280x720p@50FPS / 101 Minuten lang  |          ~1688 MiB (**100%**) |            --------                 |
-| transkodiert nach **AVC**  (MKV+AVC+Opus)  | 1280x720p@50FPS / 101 Minuten lang  |               1606 MiB (~95%) |       4069 Sekunden / ~1,13h (~21%) |
-| transkodiert nach **VP9** (WebM+VP9+Opus)  | 1280x720p@50FPS / 101 Minuten lang  |                806 MiB (~48%) |       15792 Sekunden / ~4,5h (~80%) |
-| transkodiert nach **AV1** (WebM+AV1+Opus)  | 1280x720p@50FPS / 101 Minuten lang  |                374 MiB (~22%) |   19624 Sekunden / ~5,5h (**100%**) |
+| Transkodiervorgang                        | Filmeigenschaften                   | Größe der erstellten Dateien  | Transkodierdauer                    |
+|-------------------------------------------|-------------------------------------|-------------------------------|-------------------------------------|
+| Quellmaterial von **OTR**  (AVI+AVC+MP3)  | 1280x720p@50FPS / 101 Minuten lang  |          ~1688 MiB (**100%**) |            --------                 |
+| transkodiert nach MKV+**AVC**+Opus        | 1280x720p@50FPS / 101 Minuten lang  |               1606 MiB (~95%) |       4069 Sekunden / ~1,13h (~21%) |
+| transkodiert nach WebM+**VP9**+Opus       | 1280x720p@50FPS / 101 Minuten lang  |                806 MiB (~48%) |       15792 Sekunden / ~4,5h (~80%) |
+| transkodiert nach WebM+**AV1**+Opus       | 1280x720p@50FPS / 101 Minuten lang  |                374 MiB (~22%) |   19624 Sekunden / ~5,5h (**100%**) |
 
 
 <a name="Quellmaterial"/>
