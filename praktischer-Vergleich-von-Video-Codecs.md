@@ -42,7 +42,7 @@ Die WebM- und MP4-Filme können auch direkt im FireFox (https://www.mozilla.org/
 
 ## Quellmaterial
 
-Als Quellmaterial habe ich einen Film ausgewählt, der von arte in HD (''1280x720'') ausgestrahlt und von OTR aufgezeichnet wurde.
+Als Quellmaterial habe ich einen Film ausgewählt, der von arte in HD (''1280x720'') ausgestrahlt und von OTR (https://www.onlinetvrecorder.com/) aufgezeichnet wurde.
 
 19 Minuten von diesem Film werden nicht transkodiert, weil diese vor und nach dem Film von OTR zusätzlich aufgenommen wurden, um sicher zu stellen, dass er komplett aufgezeichnet wird.
 
