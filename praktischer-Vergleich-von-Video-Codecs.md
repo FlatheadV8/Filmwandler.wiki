@@ -17,7 +17,7 @@
 
 Diese Messwerte sind nur als Richtschnur zu betrachten, da auf dem Testsystem im Hintergrund noch weitere Prozesse liefen, die zum Teil erhebliche Rechenleistung verbrauchten.
 
-__Grob gesagt, benötigen die WebM-Filme (mit AV1-Codec) gegenüber den MP4-Filmen (mit AVC-Codec) 4-fache Transkodierdauer und am Ende ist der Film dann nur 1/4 so groß.__
+__Grob gesagt, benötigen die WebM-Filme (mit AV1-Codec) gegenüber den MP4-Filmen (mit AVC-Codec) 5-fache Transkodierdauer und am Ende ist der Film dann nur 1/4 so groß.__
 
 Alle diese zum Test erstellten Filme konnte der VLC (https://www.videolan.org/vlc/) auf dem FireTV-Stick-4K (https://www.amazon.de/fire-tv-stick-4k-mit-alexa-sprachfernbedienung/dp/B08XW4FDJV) abspielen.
 
