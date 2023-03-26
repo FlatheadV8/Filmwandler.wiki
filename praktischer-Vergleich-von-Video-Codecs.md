@@ -14,10 +14,18 @@
 |      1 | transkodiert nach MKV+**AVC**+Opus        | 1280x720p@50FPS / 101 Minuten lang  |               1606 MiB (~95%) |       4069 Sekunden / ~1,13h (~21%) |
 |      1 | transkodiert nach WebM+**VP9**+Opus       | 1280x720p@50FPS / 101 Minuten lang  |                806 MiB (~48%) |       15792 Sekunden / ~4,5h (~80%) |
 |      1 | transkodiert nach WebM+**AV1**+Opus       | 1280x720p@50FPS / 101 Minuten lang  |                374 MiB (~22%) |   19624 Sekunden / ~5,5h (**100%**) |
+|  **2** | Quelle: https://4kmedia.org/tcl-supercars-uhd-4k-demo/  | 3840x2160p@30FPS (8 Bit) / 226 Sekunden lang  |   1270 MiB (**100%**) |        --------        |
+|      2 | transkodiert nach MP4+**AVC**+AAC           | 3840x2160p@30FPS / 226 Sekunden lang  |                745 MiB (~59%) |  1337 Sekunden / ~22,5 Min.     (~59%) |
+|      2 | transkodiert nach WebM+**VP9**+Opus         | 3840x2160p@30FPS / 226 Sekunden lang  |                321 MiB (~25%) |  3188 Sekunden / ~53,1 Min.    (~142%) |
+|      2 | transkodiert nach WebM+**AV1**+Opus         | 3840x2160p@30FPS / 226 Sekunden lang  |                93 MiB (~7,3%) |  2248 Sekunden / ~37,5 Min. (**100%**) |
+|  **3** | Quelle: https://4kmedia.org/samsung-extreme-sports-uhd-4k-demo/  | 3840x2160p@24FPS (10 Bit) / 126 Sekunden lang  |  799 MiB (**100%**) |    --------    |
+|      3 | transkodiert nach MP4+**AVC**+AAC (v7.3.4)  | 3840x2160p@24FPS / 126 Sekunden lang  |                361 MiB (~45%) |   820 Sekunden / ~13,7 Min.     (~59%) |
+|      3 | transkodiert nach WebM+**VP9**+Opus         | 3840x2160p@24FPS / 126 Sekunden lang  |                138 MiB (~17%) |  2428 Sekunden / ~40,5 Min.    (~175%) |
+|      3 | transkodiert nach WebM+**AV1**+Opus         | 3840x2160p@24FPS / 126 Sekunden lang  |                52 MiB (~6,5%) |  1388 Sekunden / ~23,1 Min. (**100%**) |
 
 Diese Messwerte sind nur als Richtschnur zu betrachten, da auf dem Testsystem im Hintergrund noch weitere Prozesse liefen, die zum Teil erhebliche Rechenleistung verbrauchten.
 
-__Grob gesagt, benötigen die WebM-Filme (mit AV1-Codec) gegenüber den MP4-Filmen (mit AVC-Codec) 5-fache Transkodierdauer und am Ende ist der Film dann nur 1/4 so groß. Und die WebM-Filme (mit VP9-Codec) benötigen gegenüber den MP4-Filmen (mit AVC-Codec) 4-fache Transkodierdauer und am Ende ist der Film dann nur 1/2 so groß. Demnach ist VP9 deutlich unwirtschaftlicher als AV1.__
+__Grob gesagt (auf Basis der Zahlen aus Test 1), benötigen die WebM-Filme (mit AV1-Codec) gegenüber den MP4-Filmen (mit AVC-Codec) 5-fache Transkodierdauer und am Ende ist der Film dann nur 1/4 so groß. Und die WebM-Filme (mit VP9-Codec) benötigen gegenüber den MP4-Filmen (mit AVC-Codec) 4-fache Transkodierdauer und am Ende ist der Film dann nur 1/2 so groß. Demnach ist VP9 deutlich unwirtschaftlicher als AV1.__
 
 Alle diese zum Test erstellten Filme konnte der VLC (https://www.videolan.org/vlc/) auf dem FireTV-Stick-4K (https://www.amazon.de/fire-tv-stick-4k-mit-alexa-sprachfernbedienung/dp/B08XW4FDJV) abspielen.
 
