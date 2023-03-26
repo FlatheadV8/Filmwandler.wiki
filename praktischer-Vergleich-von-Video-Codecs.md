@@ -6,7 +6,7 @@
 
 Diese Werte wurden mit dem Filmwandler in der Version v7.3.3 ermittelt.
 
-| Transkodiervorgang         | Filmeigenschaften                   | Größe der Dateien             | Transkodierdauer                    |
+| Transkodiervorgang         | Filmeigenschaften                   | Größe der erstellten Dateien  | Transkodierdauer                    |
 |----------------------------|-------------------------------------|-------------------------------|-------------------------------------|
 | Quellmaterial von **OTR**  | 1280x720p@50FPS / 101 Minuten lang  |          ~1688 MiB (**100%**) |            --------                 |
 | transkodiert nach **AVC**  | 1280x720p@50FPS / 101 Minuten lang  |               1606 MiB (~95%) |       4069 Sekunden / ~1,13h (~21%) |
