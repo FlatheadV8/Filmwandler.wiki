@@ -1,0 +1,84 @@
+# praktischer Vergleich von Video Codecs
+
+#### Menü  
+[Quellmaterial](#Quellmaterial)    
+[AVC (H.264/x264)](#AVC)    
+[VP9](#VP9)    
+[AV1](#AV1)    
+
+
+| Transkodiervorgang         | Filmeigenschaften                   | Größe der Dateien             | Transkodierdauer           |
+|----------------------------|-------------------------------------|-------------------------------|----------------------------|
+| Quellmaterial von **OTR**  | 1280x720p@50FPS / 101 Minuten lang  |          ~1688 MiB (**100%**) |   --------                 |
+| transkodiert nach **AVC**  | 1280x720p@50FPS / 101 Minuten lang  |               1606 MiB (~95%) |       4069 Sekunden / ~1,13h (~21%) |
+| transkodiert nach **VP9**  | 1280x720p@50FPS / 101 Minuten lang  |                806 MiB (~48%) |      15792 Sekunden / ~4,5h (~80%) |
+| transkodiert nach **AV1**  | 1280x720p@50FPS / 101 Minuten lang  |                374 MiB (~22%) |  19624 Sekunden / ~5,5h (**100%**) |
+
+
+<a name="Quellmaterial"/>
+
+## Quellmaterial
+
+Als Quellmaterial habe ich einen Film ausgewählt, der von arte in HD (''1280x720'') ausgestrahlt und von OTR aufgezeichnet wurde.
+
+19 Minuten von diesem Film werden nicht transkodiert, weil diese vor und nach dem Film von OTR zusätzlich aufgenommen wurden, um sicher zu stellen, dass er komplett aufgezeichnet wird.
+
+Der Film von OTR wird nur von Sekunde **''524.8''** bis Sekunde **''6644.3''** transkodiert!
+
+    # Quelle/Original von OTR aus ddem TV aufgenommen
+    2006 MiB, 120 Min. - Die_Spitzenkloepplerin_23.03.20_21-35_arte_105_TVOON_DE.mpg.HD.avi
+
+Wir haben Glück, dass der Film Progressive und nicht im Zeilensprungverfahren vorliegt, denn das Deinterlacing kostet enorm viel Transkodierzeit, wenn man es ordentlich machen will (Voreinstellung beim Filmwandler)!
+
+
+<a name="AVC"/>
+
+## AVC (H.264/x264)
+
+Dieser Test wurde am 25. März 2023 durchgeführt.
+
+    > time ~/bin/Filmwandler.sh -q Die_Spitzenkloepplerin_23.03.20_21-35_arte_105_TVOON_DE.mpg.HD.avi -z Die_Spitzenkloepplerin_-_2023-03-20_21-35_-_arte_DE_-_264.mkv -cv 264 -ca opus -schnitt 524.8-6644.3 -titel "Die Spitzenkloepplerin (Originaltitel: La dentellière)" -k "FSK 12 / 1977 / 107 Minuten / tt0075932 / Eine zurückhaltende junge Frau zieht in eine Wohnung mit einem jungen Studenten, den sie im Urlaub kennengelernt hat."
+    
+    > /usr/local/bin/ffmpeg  -probesize 9223372036854M -analyzeduration 9223372036854M -fflags +genpts -i "Die_Spitzenkloepplerin_23.03.20_21-35_arte_105_TVOON_DE.mpg.HD.avi" -map 0:v -c:v libx264 -profile:v high -preset veryslow -tune film -x264opts bluray-compat=1:vbv-maxrate=15000:vbv-bufsize=15000:level=3.2:slices=1:b-adapt=2:direct=auto:colorprim=bt709:transfer=bt709:colormatrix=bt709:keyint=100:subme=9 -crf 20 -vf pad='max(iw\,ih*(16/9)):ow/(16/9):(ow-iw)/2:(oh-ih)/2:black',setdar='16/9' -keyint_min 2-8 -c:a libopus -ac 2 -vbr 1 -compression_level 10 -b:a 200k   -map 0:a:0  -c:s copy  -ss 524.8 -to 6644.3    -disposition:a:0 default   -metadata title="Die Spitzenkloepplerin (Originaltitel: La dentellière)" -metadata description='FSK 12 / 1977 / 107 Minuten / tt0075932 / Eine zurückhaltende junge Frau zieht in eine Wohnung mit einem jungen Studenten, den sie im Urlaub kennengelernt hat.' -f matroska -y "."/"Die_Spitzenkloepplerin_-_2023-03-20_21-35_-_arte_DE_-_264".mkv
+    
+    1606 MiB, 101 Min. - Die_Spitzenkloepplerin_-_2023-03-20_21-35_-_arte_DE_-_264.mkv
+    
+    real    67m48.886s   => 4069 Sekunden Transkodierdauer => ca. 1,13 Stunden
+    user    454m39.004s
+    sys     0m58.883s
+
+Hier musste ich den MKV-Container verwenden, weil WebM nicht mit dem AVC-Codec (H.264/x264) umgehen kann.
+
+
+<a name="VP9"/>
+
+## VP9
+
+Dieser Test wurde am 25. März 2023 durchgeführt.
+
+    > time ~/bin/Filmwandler.sh -q Die_Spitzenkloepplerin_23.03.20_21-35_arte_105_TVOON_DE.mpg.HD.avi -z Die_Spitzenkloepplerin_-_2023-03-20_21-35_-_arte_DE_-_VP9.webm -cv vp9 -schnitt 524.8-6644.3 -titel "Die Spitzenkloepplerin (Originaltitel: La dentellière)" -k "FSK 12 / 1977 / 107 Minuten / tt0075932 / Eine zurückhaltende junge Frau zieht in eine Wohnung mit einem jungen Studenten, den sie im Urlaub kennengelernt hat."
+    
+    > /usr/local/bin/ffmpeg  -probesize 9223372036854M -analyzeduration 9223372036854M -fflags +genpts -i "Die_Spitzenkloepplerin_23.03.20_21-35_arte_105_TVOON_DE.mpg.HD.avi" -map 0:v -c:v libvpx-vp9 -crf 32 -b:v 0 -vf pad='max(iw\,ih*(16/9)):ow/(16/9):(ow-iw)/2:(oh-ih)/2:black',setdar='16/9' -keyint_min 2-8 -c:a libopus -ac 2 -vbr 1 -compression_level 10 -b:a 200k   -map 0:a:0  -c:s copy  -ss 524.8 -to 6644.3    -disposition:a:0 default   -metadata title="Die Spitzenkloepplerin (Originaltitel: La dentellière)" -metadata description='FSK 12 / 1977 / 107 Minuten / tt0075932 / Eine zurückhaltende junge Frau zieht in eine Wohnung mit einem jungen Studenten, den sie im Urlaub kennengelernt hat.' -f webm -y "."/"Die_Spitzenkloepplerin_-_2023-03-20_21-35_-_arte_DE_-_VP9".webm
+    
+     806 MiB, 101 Min. - Die_Spitzenkloepplerin_-_2023-03-20_21-35_-_arte_DE_-_VP9.webm
+    
+    real    263m11.929s   => 15792 Sekunden Transkodierdauer => fast 4,5 Stunden
+    user    860m45.491s
+    sys     1m39.552s
+
+
+<a name="AV1"/>
+
+## AV1
+
+Dieser Test wurde am 24. März 2023 durchgeführt.
+
+    > time ~/bin/Filmwandler.sh -q Die_Spitzenkloepplerin_23.03.20_21-35_arte_105_TVOON_DE.mpg.HD.avi -z Die_Spitzenkloepplerin_-_2023-03-20_21-35_-_arte_DE.webm -schnitt 524.8-6644.3 -titel "Die Spitzenkloepplerin (Originaltitel: La dentellière)" -k "FSK 12 / 1977 / 107 Minuten / tt0075932 / Eine zurückhaltende junge Frau zieht in eine Wohnung mit einem jungen Studenten, den sie im Urlaub kennengelernt hat."
+    
+    > /usr/local/bin/ffmpeg  -probesize 9223372036854M -analyzeduration 9223372036854M -fflags +genpts -i "Die_Spitzenkloepplerin_23.03.20_21-35_arte_105_TVOON_DE.mpg.HD.avi" -map 0:v -c:v libaom-av1 -crf 38 -b:v 0 -usage 0 -cpu-used 8 -aq-mode 2 -tune 1 -lag-in-frames 5 -vf pad='max(iw\,ih*(16/9)):ow/(16/9):(ow-iw)/2:(oh-ih)/2:black',setdar='16/9' -keyint_min 2-8 -c:a libopus -ac 2 -vbr 1 -compression_level 10 -b:a 200k   -map 0:a:0  -c:s copy  -ss 524.8 -to 6644.3    -disposition:a:0 default   -metadata title="Die Spitzenkloepplerin (Originaltitel: La dentellière)" -metadata description='FSK 12 / 1977 / 107 Minuten / tt0075932 / Eine zurückhaltende junge Frau zieht in eine Wohnung mit einem jungen Studenten, den sie im Urlaub kennengelernt hat.' -f webm -y "."/"Die_Spitzenkloepplerin_-_2023-03-20_21-35_-_arte_DE".webm
+    
+     374 MiB, 101 Min. - Die_Spitzenkloepplerin_-_2023-03-20_21-35_-_arte_DE.webm
+    
+    real    327m4.380s   => ~19624 Sekunden Transkodierdauer => fast 5,5 Stunden
+    user    755m54.527s
+    sys     8m52.931s
