@@ -18,6 +18,10 @@ Diese Werte wurden mit dem Filmwandler in der Version v7.3.3 ermittelt.
 
 Diese Messwerte sind nur als Richtschnur zu betrachten, da auf dem Testsystem im Hintergrund noch weitere Prozesse liefen, die zum Teil erhebliche Rechenleistung verbrauchten.
 
+Alle diese zum Test erstellten Filme konnte der VLC (https://www.videolan.org/vlc/) auf dem FireTV-Stick-4K abspielen.
+
+Die WebM- und MP4-Filme können auch direkt im FireFox (https://www.mozilla.org/de/firefox/browsers/) angeschaut werden.
+
 
 <a name="Software-Versionen"/>
 
