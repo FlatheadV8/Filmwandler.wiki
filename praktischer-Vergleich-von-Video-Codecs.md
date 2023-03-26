@@ -7,8 +7,6 @@
 [VP9](#VP9)    
 [AV1](#AV1)    
 
-Diese Werte wurden mit dem Filmwandler in der Version v7.3.3 ermittelt.
-
 | Transkodiervorgang                        | Filmeigenschaften                   | Größe der erstellten Dateien  | Transkodierdauer                    |
 |-------------------------------------------|-------------------------------------|-------------------------------|-------------------------------------|
 | Quellmaterial von **OTR**  (AVI+AVC+MP3)  | 1280x720p@50FPS / 101 Minuten lang  |          ~1688 MiB (**100%**) |            --------                 |
