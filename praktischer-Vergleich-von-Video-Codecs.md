@@ -1,5 +1,3 @@
-# praktischer Vergleich von Video Codecs
-
 #### Menü  
 [Quellmaterial](#Quellmaterial)    
 [AVC (H.264/x264)](#AVC)    
