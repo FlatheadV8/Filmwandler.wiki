@@ -7,13 +7,13 @@
 [VP9](#VP9)    
 [AV1](#AV1)    
 
-| Transkodiervorgang                        | Filmeigenschaften                   | Größe der erstellten Dateien  | Transkodierdauer                    |
-|-------------------------------------------|-------------------------------------|-------------------------------|-------------------------------------|
-| Quellmaterial von **OTR** (Die Spitzenklöpplerin)  | 1280x720p@50FPS / 101 Minuten lang  |          ~1688 MiB (**100%**) |            --------                 |
-| transkodiert nach MP4+**AVC**+AAC         | 1280x720p@50FPS / 101 Minuten lang  |               1610 MiB (~95%) |       4060 Sekunden / ~1,13h (~21%) |
-| transkodiert nach MKV+**AVC**+Opus        | 1280x720p@50FPS / 101 Minuten lang  |               1606 MiB (~95%) |       4069 Sekunden / ~1,13h (~21%) |
-| transkodiert nach WebM+**VP9**+Opus       | 1280x720p@50FPS / 101 Minuten lang  |                806 MiB (~48%) |       15792 Sekunden / ~4,5h (~80%) |
-| transkodiert nach WebM+**AV1**+Opus       | 1280x720p@50FPS / 101 Minuten lang  |                374 MiB (~22%) |   19624 Sekunden / ~5,5h (**100%**) |
+| Test  | Transkodiervorgang                        | Filmeigenschaften                   | Größe der erstellten Dateien  | Transkodierdauer                    |
+|-------|-------------------------------------------|-------------------------------------|-------------------------------|-------------------------------------|
+|  __1__ | Quellmaterial von **OTR** (Die Spitzenklöpplerin)  | 1280x720p@50FPS / 101 Minuten lang  |          ~1688 MiB (**100%**) |            --------                 |
+|      1 | transkodiert nach MP4+**AVC**+AAC         | 1280x720p@50FPS / 101 Minuten lang  |               1610 MiB (~95%) |       4060 Sekunden / ~1,13h (~21%) |
+|      1 | transkodiert nach MKV+**AVC**+Opus        | 1280x720p@50FPS / 101 Minuten lang  |               1606 MiB (~95%) |       4069 Sekunden / ~1,13h (~21%) |
+|      1 | transkodiert nach WebM+**VP9**+Opus       | 1280x720p@50FPS / 101 Minuten lang  |                806 MiB (~48%) |       15792 Sekunden / ~4,5h (~80%) |
+|      1 | transkodiert nach WebM+**AV1**+Opus       | 1280x720p@50FPS / 101 Minuten lang  |                374 MiB (~22%) |   19624 Sekunden / ~5,5h (**100%**) |
 
 Diese Messwerte sind nur als Richtschnur zu betrachten, da auf dem Testsystem im Hintergrund noch weitere Prozesse liefen, die zum Teil erhebliche Rechenleistung verbrauchten.
 
