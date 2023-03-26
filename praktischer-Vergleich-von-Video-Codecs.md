@@ -1,4 +1,5 @@
 #### Menü  
+[Software-Versionen beim Test](#Software-Versionen)    
 [Quellmaterial](#Quellmaterial)    
 [AVC (H.264/x264)](#AVC)    
 [VP9](#VP9)    
@@ -12,6 +13,20 @@ Diese Werte wurden mit dem Filmwandler in der Version v7.3.3 ermittelt.
 | transkodiert nach MKV+**AVC**+Opus        | 1280x720p@50FPS / 101 Minuten lang  |               1606 MiB (~95%) |       4069 Sekunden / ~1,13h (~21%) |
 | transkodiert nach WebM+**VP9**+Opus       | 1280x720p@50FPS / 101 Minuten lang  |                806 MiB (~48%) |       15792 Sekunden / ~4,5h (~80%) |
 | transkodiert nach WebM+**AV1**+Opus       | 1280x720p@50FPS / 101 Minuten lang  |                374 MiB (~22%) |   19624 Sekunden / ~5,5h (**100%**) |
+
+
+<a name="Software-Versionen"/>
+
+## Software-Versionen beim Test
+
+**FreeBSD** (https://www.freebsd.org/de/): 13.1-RELEASE-p4    
+**FFmpeg** (https://ffmpeg.org/): ffmpeg-4.4.3_1,1    
+**AVC** (https://www.videolan.org/developers/x264.html): libx264-0.164.395    
+**fdk-aac** (https://trac.ffmpeg.org/wiki/Encode/AAC): fdk-aac-2.0.2    
+**VP9** (https://www.webmproject.org/vp9/): libvpx-1.12.0    
+**AV1** (https://aomedia.org/av1/): aom-3.2.0_1    
+**Opus** (https://opus-codec.org/): opus-1.3.1    
+**Filmwandler** (https://github.com/FlatheadV8/Filmwandler): Version v7.3.3    
 
 
 <a name="Quellmaterial"/>
