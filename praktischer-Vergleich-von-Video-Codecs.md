@@ -60,15 +60,15 @@ Wir haben Glück, dass der Film Progressive und nicht im Zeilensprungverfahren v
 
 Dieser Test wurde am 26. März 2023 durchgeführt.
 
-> time ~/bin/Filmwandler.sh -q Die_Spitzenkloepplerin_23.03.20_21-35_arte_105_TVOON_DE.mpg.HD.avi -z Die_Spitzenkloepplerin_-_2023-03-20_21-35_-_arte_DE_-_MP4.mp4 -schnitt 524.8-6644.3 -titel "Die Spitzenkloepplerin (Originaltitel: La dentellière)" -k "FSK 12 / 1977 / 107 Minuten / tt0075932 / Eine zurückhaltende junge Frau zieht in eine Wohnung mit einem jungen Studenten, den sie im Urlaub kennengelernt hat."
-
-> /usr/local/bin/ffmpeg  -probesize 9223372036854M -analyzeduration 9223372036854M -fflags +genpts -i "Die_Spitzenkloepplerin_23.03.20_21-35_arte_105_TVOON_DE.mpg.HD.avi" -map 0:v -c:v libx264 -profile:v high -preset veryslow -tune film -x264opts bluray-compat=1:vbv-maxrate=15000:vbv-bufsize=15000:level=3.2:slices=1:b-adapt=2:direct=auto:colorprim=bt709:transfer=bt709:colormatrix=bt709:keyint=100:subme=9 -crf 20 -vf pad='max(iw\,ih*(16/9)):ow/(16/9):(ow-iw)/2:(oh-ih)/2:black',setdar='16/9' -keyint_min 2-8 -c:a libfdk_aac -afterburner 1 -b:a 140k   -map 0:a:0  -c:s copy  -ss 524.8 -to 6644.3  -movflags faststart  -disposition:a:0 default   -metadata title="Die Spitzenkloepplerin (Originaltitel: La dentellière)" -metadata description='FSK 12 / 1977 / 107 Minuten / tt0075932 / Eine zurückhaltende junge Frau zieht in eine Wohnung mit einem jungen Studenten, den sie im Urlaub kennengelernt hat.' -f mp4 -y "."/"Die_Spitzenkloepplerin_-_2023-03-20_21-35_-_arte_DE_-_MP4".mp4
-
-1610 MiB, 101 Min. - Die_Spitzenkloepplerin_-_2023-03-20_21-35_-_arte_DE_-_MP4.mkv
-
-real    67m39.478s   => 4060 Sekunden Transkodierdauer => ca. 1,13 Stunden
-user    453m31.700s
-sys     1m0.265s
+    > time ~/bin/Filmwandler.sh -q Die_Spitzenkloepplerin_23.03.20_21-35_arte_105_TVOON_DE.mpg.HD.avi -z Die_Spitzenkloepplerin_-_2023-03-20_21-35_-_arte_DE_-_MP4.mp4 -schnitt 524.8-6644.3 -titel "Die Spitzenkloepplerin (Originaltitel: La dentellière)" -k "FSK 12 / 1977 / 107 Minuten / tt0075932 / Eine zurückhaltende junge Frau zieht in eine Wohnung mit einem jungen Studenten, den sie im Urlaub kennengelernt hat."
+    
+    > /usr/local/bin/ffmpeg  -probesize 9223372036854M -analyzeduration 9223372036854M -fflags +genpts -i "Die_Spitzenkloepplerin_23.03.20_21-35_arte_105_TVOON_DE.mpg.HD.avi" -map 0:v -c:v libx264 -profile:v high -preset veryslow -tune film -x264opts bluray-compat=1:vbv-maxrate=15000:vbv-bufsize=15000:level=3.2:slices=1:b-adapt=2:direct=auto:colorprim=bt709:transfer=bt709:colormatrix=bt709:keyint=100:subme=9 -crf 20 -vf pad='max(iw\,ih*(16/9)):ow/(16/9):(ow-iw)/2:(oh-ih)/2:black',setdar='16/9' -keyint_min 2-8 -c:a libfdk_aac -afterburner 1 -b:a 140k   -map 0:a:0  -c:s copy  -ss 524.8 -to 6644.3  -movflags faststart  -disposition:a:0 default   -metadata title="Die Spitzenkloepplerin (Originaltitel: La dentellière)" -metadata description='FSK 12 / 1977 / 107 Minuten / tt0075932 / Eine zurückhaltende junge Frau zieht in eine Wohnung mit einem jungen Studenten, den sie im Urlaub kennengelernt hat.' -f mp4 -y "."/"Die_Spitzenkloepplerin_-_2023-03-20_21-35_-_arte_DE_-_MP4".mp4
+    
+    1610 MiB, 101 Min. - Die_Spitzenkloepplerin_-_2023-03-20_21-35_-_arte_DE_-_MP4.mkv
+    
+    real    67m39.478s   => 4060 Sekunden Transkodierdauer => ca. 1,13 Stunden
+    user    453m31.700s
+    sys     1m0.265s
 
 
 Dieser Test wurde am 25. März 2023 durchgeführt.
