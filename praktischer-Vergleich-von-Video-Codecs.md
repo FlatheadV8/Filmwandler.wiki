@@ -16,10 +16,12 @@
 |      1 | transkodiert nach WebM+**AV1**+Opus       | 1280x720p@50FPS / 101 Minuten lang  |                374 MiB (~22%) |   19624 Sekunden / ~5,5h (**100%**) |
 |  **2** | Quelle: https://4kmedia.org/tcl-supercars-uhd-4k-demo/  | 3840x2160p@30FPS (8 Bit) / 226 Sekunden lang  |   1270 MiB (**100%**) |        --------        |
 |      2 | transkodiert nach MP4+**AVC**+AAC           | 3840x2160p@30FPS / 226 Sekunden lang  |                745 MiB (~59%) |  1337 Sekunden / ~22,5 Min.     (~59%) |
+|      2 | transkodiert nach MP4+**x265**+AAC          | 3840x2160p@30FPS / 226 Sekunden lang  |                217 MiB (~17%) |   969 Sekunden / ~16,2 Min.     (~70%) |
 |      2 | transkodiert nach WebM+**VP9**+Opus         | 3840x2160p@30FPS / 226 Sekunden lang  |                321 MiB (~25%) |  3188 Sekunden / ~53,1 Min.    (~142%) |
 |      2 | transkodiert nach WebM+**AV1**+Opus         | 3840x2160p@30FPS / 226 Sekunden lang  |                93 MiB (~7,3%) |  2248 Sekunden / ~37,5 Min. (**100%**) |
 |  **3** | Quelle: https://4kmedia.org/samsung-extreme-sports-uhd-4k-demo/  | 3840x2160p@24FPS (10 Bit) / 126 Sekunden lang  |  799 MiB (**100%**) |    --------    |
 |      3 | transkodiert nach MP4+**AVC**+AAC (v7.3.4)  | 3840x2160p@24FPS / 126 Sekunden lang  |                361 MiB (~45%) |   820 Sekunden / ~13,7 Min.     (~59%) |
+|      3 | transkodiert nach MP4+**x265**+AAC          | 3840x2160p@24FPS / 126 Sekunden lang  |                127 MiB (~16%) |   633 Sekunden / ~10,6 Min.     (~46%) |
 |      3 | transkodiert nach WebM+**VP9**+Opus         | 3840x2160p@24FPS / 126 Sekunden lang  |                138 MiB (~17%) |  2428 Sekunden / ~40,5 Min.    (~175%) |
 |      3 | transkodiert nach WebM+**AV1**+Opus         | 3840x2160p@24FPS / 126 Sekunden lang  |                52 MiB (~6,5%) |  1388 Sekunden / ~23,1 Min. (**100%**) |
 
