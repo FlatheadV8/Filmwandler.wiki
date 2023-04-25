@@ -28,10 +28,10 @@ Mit diesem Skript kann man einen beliebigen Film in diese sehr verbreiteten Form
   - AVI:    "avi"   + "H.263++"         + "MP3"
   - FLV:    "flv"   + "Sorenson Spark"  + "MP3"  (Sorenson Spark: H.263)
   - AVCHD:  "m2ts"  + "H.264/AVC"       + "AC3"
-  - MKV:    "mkv"   + "VP9"             + "Vorbis"
+  - MKV:    "mkv"   + "AV1"             + "Vorbis"
   - MP4:    "mp4"   + "H.264/AVC"       + "AAC"  (dieses ist z.Z. das kompatibelste Format von allen)
   - MPG:    "mpg"   + "MPEG-1/2"        + "MP2/AC3" (je nach Auflösung wird automatisch zwischen VCD- und DVD-Format ausgewählt)
-  - OGG:    "ogg"   + "VP8"             + "Vorbis"
+  - OGG:    "ogg"   + "VP9"             + "Vorbis"
   - TS:     "ts"    + "MPEG-TS"         + "AC3"
   - WebM:   "webm"  + "AV1"             + "Opus" (leider nur in Stereo und ohne Untertitel)
 
@@ -202,7 +202,22 @@ Das Skript "transkodieren.sh" versteht genau die gleichen Optionen wie das Skrip
         # ein Beispiel, bei dem auch die erste Untertitelspur (Zählweise beginnt mit '0'!) mit übernommen wird
         /tmp/Filmwandler.sh -q Film.avi -u 0 -z Film.mp4
 
-        # Es duerfen in den Dateinamen keine Leerzeichen, Sonderzeichen
+        # so wird keine Untertitelspur übernommen
+        -u =0
+
+        # so wird den Untertitelspuren noch eine Sprache mit angegeben
+        -u 0:deu,1:eng,2:spa,3:fra,4:ita
+
+        # so werden noch externe Untertitel-Dateien mit angegeben
+        -u 0,1,Deutsch.srt,English.srt,2,3,4
+
+        # so wird den Untertitelspuren und -dateien noch eine Sprache mit angegeben
+        -u 0:deu,1:eng,Deutsch.srt:deu,English.srt:eng,2:spa,3:fra,4:ita
+
+        # so sieht das aus, wenn die Untertitel-Dateien in einem Unterverzeichnis (Sub) liegen
+        -u 0:deu,1:eng,Sub/Deutsch.srt:deu,Sub/English.srt:eng,2:spa,3:fra,4:ita
+
+        # Es dürfen in den Dateinamen keine Leerzeichen, Sonderzeichen
         # oder Klammern enthalten sein!
         # Leerzeichen kann aber innerhalb von Klammer trotzdem verwenden
         /tmp/Filmwandler.sh -q "Filmname mit Leerzeichen.avi" -z Film.mp4
@@ -403,13 +418,13 @@ Will man einen hiermit erzeugten MKV-Film im Browser ansehen, dann braucht man n
     ~/bin/Filmwandler_zu_WebM-Kontainer.sh -q Film.mkv -u =0
     ~/bin/Filmwandler_zu_WebM-Kontainer.sh -q Film.mkv -titel "Der Film" -u =0
 
-Das Format (welche Audio- und Video-Codecs in einen Container rein kommen) ist normalerweise durch die Dateiendung der Ziel-Datei vorgegeben. Also, wenn man einen MKV-Film transkodieren möchte, dann werden dort die Codecs drin sein, die laut der Vorgabe in einen MKV-Container eingebettet werden -> der Video-Codec "VP9" und der Audio-Codec "Vorbis".
-Diese Vorgabe kann mit dieser Option überschrieben werden. Übergibt man der Option "-format" eine andere Dateiendung, dann werden in dem angegeben Container die Codecs eingebettet, die laut Vorgabe in den Container rein kommen, den man dann mit der Option "-format" angegeben hat. Natürlich können nicht alle Codecs in alle möglichen Container eingebettet werden, deshalb gibt es ja die Vorgabeeinstellungen. Dafür dass das funktioniert, musst Du aufpassen!
+Das Format (welche Audio- und Video-Codecs in einen Container rein kommen) ist normalerweise durch die Dateiendung der Ziel-Datei vorgegeben. Also, wenn man einen MKV-Film transkodieren möchte, dann werden dort die Codecs drin sein, die laut der Vorgabe in einen MKV-Container eingebettet werden -> der Video-Codec "AV1" und der Audio-Codec "Vorbis" (das sind die derzeitigen Einstellungen, kann aber von jedem selbst verändert werden).
+Diese Vorgabe kann u.a. mit der Option "-format" überschrieben werden. Übergibt man der Option "-format" eine andere Dateiendung, dann werden in dem angegeben Container die Codecs eingebettet, die laut Vorgabe in den Container rein kommen, den man dann mit der Option "-format" angegeben hat. Natürlich können nicht alle Codecs in alle möglichen Container eingebettet werden, deshalb gibt es ja die Vorgabeeinstellungen. Dafür dass das funktioniert, musst Du aufpassen!
 Als Tipp: "Der einzige Container, der alle Codecs kann, ist der MKV-Kontainer!"
 
 z.B.:
 
-Will man einen Film in das MKV-Format transkodieren, dann sind die vorgegebenen Codecs dafür VP9+Vorbis.
+Will man einen Film in das MKV-Format transkodieren, dann sind die vorgegebenen Codecs dafür AV1+Vorbis.
 
     ~/bin/Filmwandler_zu_WebM-Kontainer.sh -q Film.mkv -z Film.mkv -u =0
 
@@ -417,3 +432,28 @@ Für das WebM-Format sind die vorgegebenen Codecs dafür AV1+Opus.
 Will man jetzt aber einen WebM-Film mit den Codes eines MKV-Films erstellen, dann benötigt man die Option "-format mkv".
 
     ~/bin/Filmwandler_zu_WebM-Kontainer.sh -q Film.mkv -z Film.webm -format mkv -u =0
+
+Die voreingestellten Codecs, die der Filmwandler von sich aus in die einzelnen Container einbettet,
+kann man mit der Option "-cv" und "-ca" überschreiben.
+
+        # Das Format (Video-Codec + Audio-Codec) ist normalerweise durch die Dateiendung der Ziel-Datei vorgegeben.
+        # Mit dieser Option kann der Video-Codec überschrieben werden.
+        # Video-Codec: 261, 262, 263, 264, 265, av1, divx, ffv1, flv, snow, theora, vc2, vp8, vp9, xvid
+        -cv theora
+        -cv 264
+        -cv vp9
+        -cv av1
+                        
+        # Das Format (Video-Codec + Audio-Codec) ist normalerweise durch die Dateiendung der Ziel-Datei vorgegeben.
+        # Mit dieser Option kann der Audio-Codec überschrieben werden.
+        # Audio-Codec: aac, ac3, mp2, mp3, opus, vorbis
+        -ca aac
+        -ca ac3
+        -ca opus
+        -ca vorbis
+
+    ~/bin/Filmwandler_zu_WebM-Kontainer.sh -q Film.mkv -z Film.webm -format mkv -cv vp9
+
+    ~/bin/Filmwandler_zu_WebM-Kontainer.sh -q Film.mkv -z Film.webm -format mkv -ca ac3
+
+    ~/bin/Filmwandler_zu_WebM-Kontainer.sh -q Film.mkv -z Film.webm -format mkv -cv vp9 -ca ac3
