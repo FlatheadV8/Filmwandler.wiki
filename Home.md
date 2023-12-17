@@ -98,6 +98,11 @@ abspielbar sind:
     ~/bin/Filmwandler.sh -q Aufnahme.mpeg -z meinFilm.mp4 -soll_xmaly 1024x576
     ~/bin/Filmwandler.sh -q Aufnahme.mpeg -z meinFilm.mp4 -soll_xmaly iPad
 
+mit folgenden Kommandos zeige ich wie für ein Video einen anderen Codec nutzt kann:
+
+    ~/bin/Filmwandler.sh -q Aufnahme.mpeg -z meinFilm.mkv -cv 265 -ca aac
+    ~/bin/Filmwandler.sh -q Aufnahme.mpeg -z meinFilm.webm -cv vp9 -ca vorbis
+
 Unter anderem besitzt dieses Skript Optionen, mit denen folgendes erreicht werden kann:
 * Werbung rausschneiden
 * Ausschnitte aus einem Film kopieren
