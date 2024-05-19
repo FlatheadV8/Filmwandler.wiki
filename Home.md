@@ -141,6 +141,10 @@ Dann könnte beispielsweise das Kommando, bei dem am Ende nur der Film, ohne Wer
     ~/bin/Filmwandler.sh -q Aufnahme.mpeg -z meinFilm.webm -schnitt 300-1200,1500-3300,3500-6900
     ~/bin/Filmwandler.sh -q Film_mit_Werbung.avi -z Film_ohne_Werbung.mp4 -schnitt 34-54,332-342,355-2469,2971-4543,5031-6228,6611-8554,8855-9363
 
+Zu beachten ist hierbei, dass FFMPEG beim schneiden sehr viel mehr Speicherplatz benötigt.
+Beispielsweise reichen 64 GB RAM nicht aus, wenn man einen BD-Rip mit einer Größe von 30 GB (mit 4 Tonspuren und 13 Untertitelspuren) schneiden möchte.
+Manchmal geht es, wenn man den Schnitt ohne Untertitelspuren bzw. mit einer verringerten Anzahl an Tonspuren durchführt.
+
 Nehmen wir an, wir möchten einen Film, der im Format 720x576 vorliegt und sowohl oben als auch unten einen schwarzen Balken hat (Breitwandfilm) und eine 16/9-Aufnahme enthält, von seinen schwarzen Balken befreien.
 
 Die Balken haben oben und unten jeweils eine höhe von 72 Bildpunkten (Pixel), dann könnte man das mit diesem Kommando beispielsweise erreichen:
